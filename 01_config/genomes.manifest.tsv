@@ -1,0 +1,3 @@
+name	build	source_path		dest_path
+sacCer3.fa.gz	sacCer3	https://hgdownload.soe.ucsc.edu/goldenPath/sacCer3/bigZips/sacCer3.fa.gz		00_raw/ref/sacCer3/genomes/
+sacCer3.chrom.sizes	sacCer3	https://hgdownload.soe.ucsc.edu/goldenPath/sacCer3/bigZips/sacCer3.chrom.sizes		00_raw/ref/sacCer3/genomes/

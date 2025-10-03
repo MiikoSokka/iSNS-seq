@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+
+#SBATCH -J map
+#SBATCH -p batch               # or 'gpu', 'largemem' etc. depending on Oscar partition
+#SBATCH -t 24:00:00
+#SBATCH --cpus-per-task=24
+#SBATCH --mem=64G
+#SBATCH -o logs/map_%j.out
+#SBATCH -e logs/map_%j.err
+
+set -euo pipefail
+
+# Activate environment (module or conda)
+module purge
+module load bowtie2/2.5.4 samtools/1.19
+
+# Resolve project root
+if PROJECT_ROOT="$(git rev-parse --show-toplevel 2>/dev/null)"; then
+  true
+else
+  echo "Warning: not in git repo, falling back to pwd" >&2
+  PROJECT_ROOT="$(pwd)"
+fi
+
+# Reuse your existing mapping script
+bash "$PROJECT_ROOT/01_map.sh"

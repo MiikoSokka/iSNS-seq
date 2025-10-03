@@ -1,0 +1,1 @@
+Start with creating a local git repository. Many of the scripts use git to define root directory.

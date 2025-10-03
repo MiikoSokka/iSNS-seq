@@ -1,0 +1,1 @@
+The known origins are from https://cerevisiae.oridb.org/data_output.php?main=sc_ori&table=sc_ori&ext_format=BED;FASTA;&format=tab and store in 00_raw/ref/sacCer1/annotations/oridb as sacCer1_ARS_oridb.tsv.

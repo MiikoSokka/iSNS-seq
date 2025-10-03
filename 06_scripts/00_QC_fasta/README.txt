@@ -1,0 +1,1 @@
+This folder contains scripts to QC fastq files.

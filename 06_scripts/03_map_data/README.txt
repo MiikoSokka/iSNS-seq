@@ -1,0 +1,1 @@
+This folder contains scripts to map the fastq files to sacCer3 genome.
