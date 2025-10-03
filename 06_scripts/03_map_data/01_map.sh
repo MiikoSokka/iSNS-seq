@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Map paired-end FASTQs listed in 01_config/samples.tsv with Bowtie2, sort & index BAMs.
+# BAMs saved under 02_intermediate/bam_raw/, named by sample_name with "_raw" suffix.
 # Always use sacCer3_spikeins index under $PROJECT_ROOT/00_raw/ref/sacCer3/indexes/.
 
 set -euo pipefail
@@ -18,7 +19,7 @@ CONFIG_TSV="$PROJECT_ROOT/01_config/samples.tsv"
 
 # Output dirs
 OUTDIR="${OUTDIR:-$PROJECT_ROOT/02_intermediate}"
-SAMDIR="$OUTDIR/bam"
+SAMDIR="$OUTDIR/bam_raw"
 mkdir -p "$SAMDIR"
 
 # Threads
@@ -48,26 +49,26 @@ say() { printf "%b" "$*"; }
 
 # --------------------------- mapping loop ---------------------------
 
-# Parse only sample_id, fastq1, fastq2 (ignore genome column)
+# Parse: sample_id, sample_name, fastq1, fastq2
 awk -v OFS='\t' '
   BEGIN{FS="\t"}
   /^[[:space:]]*#/ {next}
   NF==0 {next}
   NR==1 && $1 ~ /^sample_id$/ {next}
-  {print $1, $4, $5}
-' "$CONFIG_TSV" | while IFS=$'\t' read -r sample_id fastq1 fastq2; do
+  {print $1, $2, $3, $4}
+' "$CONFIG_TSV" | while IFS=$'\t' read -r sample_id sample_name fastq1 fastq2; do
   READ1="$PROJECT_ROOT/$fastq1"
   READ2="$PROJECT_ROOT/$fastq2"
 
   if [ ! -f "$READ1" ] || [ ! -f "$READ2" ]; then
-    echo "Error: FASTQ files not found for $sample_id" >&2
+    echo "Error: FASTQ files not found for $sample_name ($sample_id)" >&2
     exit 1
   fi
 
-  say "\nWorking on ${sample_id}:\n$READ1\n$READ2\n"
-  say "\nMapping sample ${sample_id}..."
+  say "\nWorking on ${sample_name}:\n$READ1\n$READ2\n"
+  say "\nMapping sample ${sample_name}..."
 
-  SORTTMP="${TMPDIR:-$OUTDIR/tmp}/samtools_sort_${sample_id}"
+  SORTTMP="${TMPDIR:-$OUTDIR/tmp}/samtools_sort_${sample_name}"
   mkdir -p "$SORTTMP"
 
   bowtie2 \
@@ -85,7 +86,7 @@ awk -v OFS='\t' '
     -L 19 \
     -i C,1,0 \
     --score-min C,40,0 \
-  | samtools sort -T "$SORTTMP/srt" -o "$SAMDIR/${sample_id}.bam" -
+  | samtools sort -T "$SORTTMP/srt" -o "$SAMDIR/${sample_name}_raw.bam" -
 
   say "\nDone.\n"
 done

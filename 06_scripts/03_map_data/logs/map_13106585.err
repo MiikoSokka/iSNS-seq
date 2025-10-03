@@ -1,0 +1,64 @@
+1843253 reads; of these:
+  1843253 (100.00%) were paired; of these:
+    116117 (6.30%) aligned concordantly 0 times
+    849942 (46.11%) aligned concordantly exactly 1 time
+    877194 (47.59%) aligned concordantly >1 times
+    ----
+    116117 pairs aligned concordantly 0 times; of these:
+      18541 (15.97%) aligned discordantly 1 time
+    ----
+    97576 pairs aligned 0 times concordantly or discordantly; of these:
+      195152 mates make up the pairs; of these:
+        119409 (61.19%) aligned 0 times
+        28246 (14.47%) aligned exactly 1 time
+        47497 (24.34%) aligned >1 times
+96.76% overall alignment rate
+[bam_sort_core] merging from 1 files and 1 in-memory blocks...
+1958166 reads; of these:
+  1958166 (100.00%) were paired; of these:
+    159514 (8.15%) aligned concordantly 0 times
+    762420 (38.94%) aligned concordantly exactly 1 time
+    1036232 (52.92%) aligned concordantly >1 times
+    ----
+    159514 pairs aligned concordantly 0 times; of these:
+      7159 (4.49%) aligned discordantly 1 time
+    ----
+    152355 pairs aligned 0 times concordantly or discordantly; of these:
+      304710 mates make up the pairs; of these:
+        243451 (79.90%) aligned 0 times
+        20856 (6.84%) aligned exactly 1 time
+        40403 (13.26%) aligned >1 times
+93.78% overall alignment rate
+[bam_sort_core] merging from 1 files and 1 in-memory blocks...
+1810932 reads; of these:
+  1810932 (100.00%) were paired; of these:
+    33172 (1.83%) aligned concordantly 0 times
+    457359 (25.26%) aligned concordantly exactly 1 time
+    1320401 (72.91%) aligned concordantly >1 times
+    ----
+    33172 pairs aligned concordantly 0 times; of these:
+      1671 (5.04%) aligned discordantly 1 time
+    ----
+    31501 pairs aligned 0 times concordantly or discordantly; of these:
+      63002 mates make up the pairs; of these:
+        35864 (56.93%) aligned 0 times
+        6257 (9.93%) aligned exactly 1 time
+        20881 (33.14%) aligned >1 times
+99.01% overall alignment rate
+[bam_sort_core] merging from 1 files and 1 in-memory blocks...
+2549097 reads; of these:
+  2549097 (100.00%) were paired; of these:
+    131135 (5.14%) aligned concordantly 0 times
+    1200812 (47.11%) aligned concordantly exactly 1 time
+    1217150 (47.75%) aligned concordantly >1 times
+    ----
+    131135 pairs aligned concordantly 0 times; of these:
+      9512 (7.25%) aligned discordantly 1 time
+    ----
+    121623 pairs aligned 0 times concordantly or discordantly; of these:
+      243246 mates make up the pairs; of these:
+        184160 (75.71%) aligned 0 times
+        20509 (8.43%) aligned exactly 1 time
+        38577 (15.86%) aligned >1 times
+96.39% overall alignment rate
+[bam_sort_core] merging from 2 files and 1 in-memory blocks...
