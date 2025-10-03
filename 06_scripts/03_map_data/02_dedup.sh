@@ -9,7 +9,7 @@ else
   PROJECT_ROOT="$(pwd)"
 fi
 
-INDIR="$PROJECT_ROOT/02_intermediate/bam"
+INDIR="$PROJECT_ROOT/02_intermediate/bam_raw"
 OUTDIR="$PROJECT_ROOT/02_intermediate/bam_dedup"
 mkdir -p "$OUTDIR"
 

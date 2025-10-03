@@ -33,7 +33,7 @@ detect_cpus() {
   fi
 }
 CPUS_AVAIL="$(detect_cpus)"
-THREADS="${THREADS_OVERRIDE:-$(( CPUS_AVAIL<24 ? CPUS_AVAIL : 24 ))}"
+THREADS="${THREADS_OVERRIDE:-$(( CPUS_AVAIL<100 ? CPUS_AVAIL : 100 ))}"
 
 command -v bowtie2 >/dev/null 2>&1 || { echo "Error: bowtie2 not found." >&2; exit 1; }
 command -v samtools >/dev/null 2>&1 || { echo "Error: samtools not found." >&2; exit 1; }
