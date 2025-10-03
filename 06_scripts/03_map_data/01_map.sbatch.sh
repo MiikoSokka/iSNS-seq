@@ -23,4 +23,4 @@ else
 fi
 
 # Reuse your existing mapping script
-bash "$PROJECT_ROOT/01_map.sh"
+bash "$PROJECT_ROOT/06_scripts/03_map_data/01_map.sh"
