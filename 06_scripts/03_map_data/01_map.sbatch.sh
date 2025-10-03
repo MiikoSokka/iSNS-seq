@@ -12,7 +12,7 @@ set -euo pipefail
 
 # Activate environment (module or conda)
 module purge
-module load bowtie2/2.5.4 samtools/1.19
+module load bowtie2/2.5.3-qgscc2u samtools/1.16.1-txuglks
 
 # Resolve project root
 if PROJECT_ROOT="$(git rev-parse --show-toplevel 2>/dev/null)"; then
