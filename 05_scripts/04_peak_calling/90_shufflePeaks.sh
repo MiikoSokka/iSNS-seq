@@ -9,6 +9,7 @@ else
   PROJECT_ROOT="$(pwd)"
 fi
 
+GENOMEFILE="$PROJECT_ROOT"/00_raw/ref/sacCer3/genomes/sacCer3.chrom.sizes
 # Make sure bedtools is available
 command -v shuffleBed >/dev/null 2>&1 || {
   echo "Error: shuffleBed not found in PATH. Install bedtools first." >&2
@@ -19,6 +20,6 @@ command -v shuffleBed >/dev/null 2>&1 || {
 find "$PROJECT_ROOT/03_results/peaks" -type f -name "*.bed" -print0 | while IFS= read -r -d '' bed; do
   echo "Shuffling: $bed"
   out="${bed%.bed}.shuffled.bed"
-  shuffleBed -i "$bed" -g <(cut -f1,2 "$bed" | sort -u | awk '{print $1"\t"$2}') | sort -k1,1 -k2,2n > "$out"
+  shuffleBed -i "$bed" -g "$GENOMEFILE" | sort -k1,1 -k2,2n > "$out"
   echo "  → Saved as: $out"
 done

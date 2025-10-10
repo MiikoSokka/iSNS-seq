@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import os
 
 # Function to extend the genomic ranges by x bp in both directions
-def extend_bed_ranges(bed_file, extension=500):
+def extend_bed_ranges(bed_file, extension):
     df = pd.read_csv(bed_file, sep='\t', header=None)
     df[1] = df[1] - extension  # Extend upstream
     df[2] = df[2] + extension  # Extend downstream
@@ -14,8 +14,7 @@ def extend_bed_ranges(bed_file, extension=500):
 
 def compute_sn_ppv(
     known_ORIs: pd.DataFrame,
-    treatment_peaks: pd.DataFrame,
-    known_id_col: int = 3,   # column in known_ORIs that uniquely identifies an ORI (e.g. name)
+    treatment_peaks: pd.DataFrame
 ) -> pd.DataFrame:
     """
     Compute cumulative Sensitivity (SN) and PPV in one pass.
@@ -40,7 +39,7 @@ def compute_sn_ppv(
 
     for iv in inter:
         row_id = int(iv[n_cols_A - 1])                 # _row_id
-        known_id = iv[n_cols_A + known_id_col]         # id column inside B block
+        known_id = iv[n_cols_A + 3]         # id column (4th)inside B block
         s = row_to_known.get(row_id)
         if s is None:
             s = set()
@@ -80,24 +79,61 @@ def compute_sn_ppv(
 
 
 
-def process_overlap_counts(known_ori_bed, treatment_files, known_id_col: int = 3):
-    # known_ORIs as BED-like DataFrame (no header)
+def process_overlap_counts(
+    known_ori_bed,
+    treatment_files,
+    extension=500,
+    equalize_lengths: bool = False,
+):
+    """
+    Driver that computes cumulative SN and PPV for each treatment file.
+
+    Parameters
+    ----------
+    known_ori_bed : str
+        Path to known ORIs BED (no header).
+    treatment_files : list[str]
+        Paths to treatment BED-like files to be extended and evaluated.
+    equalize_lengths : bool, default=False
+        If True, make all treatment sets the same length by truncating each
+        to the minimum number of rows observed (cut from tail).
+
+    Returns
+    -------
+    sn_results_dict : dict[str, pd.DataFrame]
+    ppv_results_dict : dict[str, pd.DataFrame]
+    """
+
+    # Load known ORIs once
     known_ORIs = pd.read_csv(known_ori_bed, sep='\t', header=None)
 
+    # First pass: load, extend, sort each treatment; record lengths
+    prepared = {}   # filename -> sorted DataFrame
+    lengths = {}    # filename -> row count
+
+    for treatment_file in treatment_files:
+        tp = extend_bed_ranges(treatment_file, extension)
+        # Sort by score column (4th col → index 3), highest first
+        tp_sorted = tp.sort_values(by=3, ascending=False).reset_index(drop=True)
+        prepared[treatment_file] = tp_sorted
+        lengths[treatment_file] = len(tp_sorted)
+
+    # Determine minimum length if equalization requested
+    min_len = min(lengths.values()) if lengths else 0
+
+    if equalize_lengths and min_len > 0:
+        # Truncate each DF to the same number of rows (keep head; cut from tail)
+        for k in prepared:
+            prepared[k] = prepared[k].head(min_len).reset_index(drop=True)
+
+    # Second pass: compute metrics
     sn_results_dict = {}
     ppv_results_dict = {}
 
-    for treatment_file in treatment_files:
-        # Your existing pre-processing
-        treatment_peaks = extend_bed_ranges(treatment_file)
+    for treatment_file, treatment_peaks_sorted in prepared.items():
+        combined = compute_sn_ppv(known_ORIs, treatment_peaks_sorted)
 
-        # Sort by score column (4th col → index 3), highest first
-        treatment_peaks_sorted = treatment_peaks.sort_values(by=3, ascending=False).reset_index(drop=True)
-
-        # Fast combined computation
-        combined = compute_sn_ppv(known_ORIs, treatment_peaks_sorted, known_id_col=known_id_col)
-
-        # Split into the same schemas your plotting expects
+        # Split into the shapes your plotting expects
         SN_df = combined[['Total_Count', 'Cumulative_Overlap_Count', 'SN_Percentage']].rename(
             columns={'SN_Percentage': 'Overlap_Percentage'}
         )
