@@ -1,0 +1,1 @@
+for i in {1..10} ; do if [ $i -lt 10 ]; then i=0$i ; fi ; gshuf <( tail -n +2 ../FORK.inits.midpoints.rankedByClusterAndDistance.bed ) | awk 'OFS="\t" {print NR,$1,$2,$3,$4,$5,$6,$7,$8}' > random-sort-order-${i}.txt ; done

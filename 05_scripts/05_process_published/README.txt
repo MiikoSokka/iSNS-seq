@@ -1,0 +1,1 @@
+These are short scripts to process the bed files to 3+1 format, where the 4th column is the score

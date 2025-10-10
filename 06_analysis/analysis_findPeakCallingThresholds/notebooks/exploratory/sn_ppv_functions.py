@@ -1,0 +1,111 @@
+import pandas as pd
+import pybedtools
+import matplotlib.pyplot as plt
+import os
+
+# Function to extend the genomic ranges by x bp in both directions
+def extend_bed_ranges(bed_file, extension=500):
+    df = pd.read_csv(bed_file, sep='\t', header=None)
+    df[1] = df[1] - extension  # Extend upstream
+    df[2] = df[2] + extension  # Extend downstream
+    df[1] = df[1].apply(lambda x: max(0, x))  # Ensure no negative coordinates
+    return df
+
+
+def compute_sn_ppv(
+    known_ORIs: pd.DataFrame,
+    treatment_peaks: pd.DataFrame,
+    known_id_col: int = 3,   # column in known_ORIs that uniquely identifies an ORI (e.g. name)
+) -> pd.DataFrame:
+    """
+    Compute cumulative Sensitivity (SN) and PPV in one pass.
+    - SN: cumulative unique known ORIs found / total known ORIs
+    - PPV: cumulative unique known ORIs found / total peaks processed
+
+    Returns a DataFrame (same length/order as treatment_peaks) with:
+        Total_Count, Cumulative_Overlap_Count, SN_Percentage, PPV_Percentage
+    """
+    # Keep original order with a stable row id that survives through bedtools
+    treatment = treatment_peaks.copy().reset_index(drop=True)
+    treatment['_row_id'] = treatment.index
+
+    bt_treat = pybedtools.BedTool.from_dataframe(treatment)
+    bt_known = pybedtools.BedTool.from_dataframe(known_ORIs)
+
+    # One bulk intersect: append B (known) fields to A (treatment) rows
+    inter = bt_treat.intersect(bt_known, wb=True)
+
+    n_cols_A = treatment.shape[1]  # includes _row_id
+    row_to_known = {}
+
+    for iv in inter:
+        row_id = int(iv[n_cols_A - 1])                 # _row_id
+        known_id = iv[n_cols_A + known_id_col]         # id column inside B block
+        s = row_to_known.get(row_id)
+        if s is None:
+            s = set()
+            row_to_known[row_id] = s
+        s.add(known_id)
+
+    total_known = len(known_ORIs)
+    found = set()
+    cum_overlap = 0
+
+    total_counts, cum_overlaps, sn_pct, ppv_pct = [], [], [], []
+
+    for i in range(len(treatment)):
+        total_count = i + 1
+        total_counts.append(total_count)
+
+        # Add any *new* known IDs discovered at this peak
+        for kid in row_to_known.get(i, ()):
+            if kid not in found:
+                found.add(kid)
+                cum_overlap += 1
+
+        cum_overlaps.append(cum_overlap)
+
+        sn = (cum_overlap / total_known * 100.0) if total_known > 0 else 0.0
+        ppv = (cum_overlap / total_count * 100.0)
+
+        sn_pct.append(sn)
+        ppv_pct.append(ppv)
+
+    return pd.DataFrame({
+        'Total_Count': total_counts,
+        'Cumulative_Overlap_Count': cum_overlaps,
+        'SN_Percentage': sn_pct,
+        'PPV_Percentage': ppv_pct,
+    }, index=treatment_peaks.index)
+
+
+
+def process_overlap_counts(known_ori_bed, treatment_files, known_id_col: int = 3):
+    # known_ORIs as BED-like DataFrame (no header)
+    known_ORIs = pd.read_csv(known_ori_bed, sep='\t', header=None)
+
+    sn_results_dict = {}
+    ppv_results_dict = {}
+
+    for treatment_file in treatment_files:
+        # Your existing pre-processing
+        treatment_peaks = extend_bed_ranges(treatment_file)
+
+        # Sort by score column (4th col → index 3), highest first
+        treatment_peaks_sorted = treatment_peaks.sort_values(by=3, ascending=False).reset_index(drop=True)
+
+        # Fast combined computation
+        combined = compute_sn_ppv(known_ORIs, treatment_peaks_sorted, known_id_col=known_id_col)
+
+        # Split into the same schemas your plotting expects
+        SN_df = combined[['Total_Count', 'Cumulative_Overlap_Count', 'SN_Percentage']].rename(
+            columns={'SN_Percentage': 'Overlap_Percentage'}
+        )
+        PPV_df = combined[['Total_Count', 'Cumulative_Overlap_Count', 'PPV_Percentage']].rename(
+            columns={'PPV_Percentage': 'Overlap_Percentage'}
+        )
+
+        sn_results_dict[treatment_file] = SN_df
+        ppv_results_dict[treatment_file] = PPV_df
+
+    return sn_results_dict, ppv_results_dict

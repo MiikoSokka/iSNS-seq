@@ -6,6 +6,7 @@
 *.fastq*
 *.fq*
 *.bam
+*bam.bai
 *.sam
 *.cram
 *.bt2
