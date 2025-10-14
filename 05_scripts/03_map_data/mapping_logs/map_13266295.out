@@ -1,0 +1,40 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 13266295
+##  Job Name : map
+##  Nodelist : node1916
+##      CPUs : 
+##  Mem/Node : 65536 MB
+## Directory : /oscar/data/nneretti/msokka/iSNS-seq/05_scripts/03_map_data
+##   Job Started : Fri Oct 10 01:22:25 PM EDT 2025
+###############################################################################
+
+Working on tSNS_rep1:
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_02/MSL3_02_CKDL210021095-1a-15_HMH2MDSX2_L3_1.fq.gz
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_02/MSL3_02_CKDL210021095-1a-15_HMH2MDSX2_L3_2.fq.gz
+
+Mapping sample tSNS_rep1...
+Done.
+
+Working on iSNS_rep1:
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_03/MSL3_03_CKDL210021095-1a-3_HMH2MDSX2_L3_1.fq.gz
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_03/MSL3_03_CKDL210021095-1a-3_HMH2MDSX2_L3_2.fq.gz
+
+Mapping sample iSNS_rep1...
+Done.
+
+Working on tSNS_rep2:
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_08/MSL3_08_CKDL210021095-1a-18_HMH2MDSX2_L3_1.fq.gz
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_08/MSL3_08_CKDL210021095-1a-18_HMH2MDSX2_L3_2.fq.gz
+
+Mapping sample tSNS_rep2...
+Done.
+
+Working on iSNS_rep2:
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_09/MSL3_09_CKDL210021095-1a-6_HMH2MDSX2_L3_1.fq.gz
+/oscar/data/nneretti/msokka/iSNS-seq/00_raw/fastq/MSL3_09/MSL3_09_CKDL210021095-1a-6_HMH2MDSX2_L3_2.fq.gz
+
+Mapping sample iSNS_rep2...
+Done.
+
+Prepare bam index...
+Done.

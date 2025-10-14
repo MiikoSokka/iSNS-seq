@@ -1,1 +1,0 @@
-The data is from https://github.com/JohnUrban shared folder 02-nocontrol-kall-q01.

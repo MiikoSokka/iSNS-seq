@@ -1,0 +1,99 @@
+INFO  @ Tue, 07 Sep 2021 15:04:53: 
+# Command line: callpeak --nomodel --extsize 100 --tempdir peaks/02-control-kall-q01//tmp -t bam/belsky-2015-orc-async-rep1-enhancedlocal.bam -c /mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam -g 12159476 --keep-dup all --outdir peaks/02-control-kall-q01/ -n belsky-2015-orc-async-rep1-enhancedlocal_seed10468 --bdg --SPMR -q 0.01 --seed 10468
+# ARGUMENTS LIST:
+# name = belsky-2015-orc-async-rep1-enhancedlocal_seed10468
+# format = AUTO
+# ChIP-seq file = ['bam/belsky-2015-orc-async-rep1-enhancedlocal.bam']
+# control file = ['/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam']
+# effective genome size = 1.22e+07
+# band width = 300
+# model fold = [5, 50]
+# qvalue cutoff = 1.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 1000 bps and 10000 bps
+# Broad region calling is off
+# Paired-End mode is off
+# MACS will save fragment pileup signal per million reads
+ 
+INFO  @ Tue, 07 Sep 2021 15:04:53: #1 read tag files... 
+INFO  @ Tue, 07 Sep 2021 15:04:53: #1 read treatment tags... 
+INFO  @ Tue, 07 Sep 2021 15:04:53: Detected format is: BAM 
+INFO  @ Tue, 07 Sep 2021 15:04:53: * Input file is gzipped. 
+INFO  @ Tue, 07 Sep 2021 15:05:05:  1000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:16:  2000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:27:  3000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:39:  4000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:51:  5000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:02:  6000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:16: 6479310 reads have been read. 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1.2 read input tags... 
+INFO  @ Tue, 07 Sep 2021 15:06:17: Detected format is: BAM 
+INFO  @ Tue, 07 Sep 2021 15:06:17: * Input file is gzipped. 
+INFO  @ Tue, 07 Sep 2021 15:06:26:  1000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:36:  2000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:44:  3000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:51:  4000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:00:  5000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:08:  6000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:14:  7000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:22:  8000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:30:  9000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:38:  10000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:45:  11000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:07:52:  12000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:00:  13000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:07:  14000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:14:  15000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:21:  16000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:28:  17000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:36:  18000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:42:  19000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:48:  20000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:08:54:  21000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:00:  22000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:06:  23000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:13:  24000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:19:  25000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:25:  26000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:31:  27000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:36:  28000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:42:  29000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:48:  30000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:09:54:  31000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:00:  32000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:06:  33000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:11:  34000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:16:  35000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:22:  36000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:28:  37000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:36:  38000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:10:49:  39000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:11:03:  40000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:11:16:  41000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:11:30:  42000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:11:43:  43000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:11:56:  44000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:12:08:  45000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:12:21:  46000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:14:56: 46962408 reads have been read. 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #1 tag size is determined as 50 bps 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #1 tag size = 50.0 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #1  total tags in treatment: 6479310 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #1  total tags in control: 46962408 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #1 finished! 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #2 Build Peak Model... 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #2 Skipped... 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #2 Use 100 as fragment length 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #3 Call peaks... 
+INFO  @ Tue, 07 Sep 2021 15:15:01: #3 Pre-compute pvalue-qvalue table... 
+INFO  @ Tue, 07 Sep 2021 15:22:42: #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ Tue, 07 Sep 2021 15:22:42: #3   Write bedGraph files for treatment pileup (after scaling if necessary)... belsky-2015-orc-async-rep1-enhancedlocal_seed10468_treat_pileup.bdg 
+INFO  @ Tue, 07 Sep 2021 15:22:42: #3   Write bedGraph files for control lambda (after scaling if necessary)... belsky-2015-orc-async-rep1-enhancedlocal_seed10468_control_lambda.bdg 
+INFO  @ Tue, 07 Sep 2021 15:22:42: #3   --SPMR is requested, so pileup will be normalized by sequencing depth in million reads. 
+INFO  @ Tue, 07 Sep 2021 15:22:42: #3 Call peaks for each chromosome... 
+INFO  @ Tue, 07 Sep 2021 15:24:09: #4 Write output xls file... peaks/02-control-kall-q01/belsky-2015-orc-async-rep1-enhancedlocal_seed10468_peaks.xls 
+INFO  @ Tue, 07 Sep 2021 15:24:09: #4 Write peak in narrowPeak format file... peaks/02-control-kall-q01/belsky-2015-orc-async-rep1-enhancedlocal_seed10468_peaks.narrowPeak 
+INFO  @ Tue, 07 Sep 2021 15:24:09: #4 Write summits bed file... peaks/02-control-kall-q01/belsky-2015-orc-async-rep1-enhancedlocal_seed10468_summits.bed 
+INFO  @ Tue, 07 Sep 2021 15:24:09: Done! 

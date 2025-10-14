@@ -1,0 +1,52 @@
+INFO  @ Tue, 07 Sep 2021 15:04:53: 
+# Command line: callpeak --tempdir peaks/04-nocontrol-k1-q001//tmp --nomodel --extsize 100 -t bam/belsky-2015-orc-async-rep2-enhancedendtoend.bam -g 12159476 --keep-dup 1 --outdir peaks/04-nocontrol-k1-q001/ -n belsky-2015-orc-async-rep2-enhancedendtoend_seed10468 --bdg --SPMR -q 0.001 --seed 10468
+# ARGUMENTS LIST:
+# name = belsky-2015-orc-async-rep2-enhancedendtoend_seed10468
+# format = AUTO
+# ChIP-seq file = ['bam/belsky-2015-orc-async-rep2-enhancedendtoend.bam']
+# control file = None
+# effective genome size = 1.22e+07
+# band width = 300
+# model fold = [5, 50]
+# qvalue cutoff = 1.00e-03
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is off
+# MACS will save fragment pileup signal per million reads
+ 
+INFO  @ Tue, 07 Sep 2021 15:04:53: #1 read tag files... 
+INFO  @ Tue, 07 Sep 2021 15:04:53: #1 read treatment tags... 
+INFO  @ Tue, 07 Sep 2021 15:04:54: Detected format is: BAM 
+INFO  @ Tue, 07 Sep 2021 15:04:54: * Input file is gzipped. 
+INFO  @ Tue, 07 Sep 2021 15:05:05:  1000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:15:  2000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:25:  3000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:38:  4000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:05:50:  5000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:01:  6000000 reads parsed 
+INFO  @ Tue, 07 Sep 2021 15:06:17: 6342718 reads have been read. 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1 tag size is determined as 50 bps 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1 tag size = 50.0 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1  total tags in treatment: 6342718 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1 user defined the maximum tags... 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1 filter out redundant tags at the same location and the same strand by allowing at most 1 tag(s) 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1  tags after filtering in treatment: 1449339 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1  Redundant rate of treatment: 0.77 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #1 finished! 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #2 Build Peak Model... 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #2 Skipped... 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #2 Use 100 as fragment length 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #3 Call peaks... 
+INFO  @ Tue, 07 Sep 2021 15:06:17: #3 Pre-compute pvalue-qvalue table... 
+INFO  @ Tue, 07 Sep 2021 15:06:46: #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ Tue, 07 Sep 2021 15:06:46: #3   Write bedGraph files for treatment pileup (after scaling if necessary)... belsky-2015-orc-async-rep2-enhancedendtoend_seed10468_treat_pileup.bdg 
+INFO  @ Tue, 07 Sep 2021 15:06:46: #3   Write bedGraph files for control lambda (after scaling if necessary)... belsky-2015-orc-async-rep2-enhancedendtoend_seed10468_control_lambda.bdg 
+INFO  @ Tue, 07 Sep 2021 15:06:46: #3   --SPMR is requested, so pileup will be normalized by sequencing depth in million reads. 
+INFO  @ Tue, 07 Sep 2021 15:06:46: #3 Call peaks for each chromosome... 
+INFO  @ Tue, 07 Sep 2021 15:07:06: #4 Write output xls file... peaks/04-nocontrol-k1-q001/belsky-2015-orc-async-rep2-enhancedendtoend_seed10468_peaks.xls 
+INFO  @ Tue, 07 Sep 2021 15:07:06: #4 Write peak in narrowPeak format file... peaks/04-nocontrol-k1-q001/belsky-2015-orc-async-rep2-enhancedendtoend_seed10468_peaks.narrowPeak 
+INFO  @ Tue, 07 Sep 2021 15:07:06: #4 Write summits bed file... peaks/04-nocontrol-k1-q001/belsky-2015-orc-async-rep2-enhancedendtoend_seed10468_summits.bed 
+INFO  @ Tue, 07 Sep 2021 15:07:06: Done! 

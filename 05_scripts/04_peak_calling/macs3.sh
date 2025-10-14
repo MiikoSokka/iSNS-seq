@@ -17,7 +17,7 @@ fi
 
 BAMDIR="$PROJECT_ROOT/02_intermediate/bam_dedup"
 GSIZE=12e6
-QVALUE=0.10
+QVALUE=0.5
 OUTDIR="$PROJECT_ROOT/03_results/peaks/macs3_q$QVALUE"
 mkdir -p "$OUTDIR"
 
@@ -60,7 +60,7 @@ find "$BAMDIR" -type f -name '*_raw.dedup.bam' -print0 \
   samtools view -b "$bam" \
   -o temp.bam \
   -h \
-  $(samtools idxstats "$bam" | cut -f1 | grep -v -E '^(chrM|\*)$')
+  $(samtools idxstats "$bam" | cut -f1 | grep -v -E '^(chrM|SNSmimic|BKGmimic\*)$')
 
   macs3 callpeak \
     -t temp.bam \

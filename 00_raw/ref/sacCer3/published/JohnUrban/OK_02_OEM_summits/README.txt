@@ -1,1 +1,0 @@
-The data is from https://github.com/JohnUrban shared folder recomendedFiles/02-OEM-summits.

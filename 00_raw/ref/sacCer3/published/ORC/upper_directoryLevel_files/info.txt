@@ -1,0 +1,15 @@
+Mapping
+coverage
+bedtools
+kenttools
+macs
+GSIZE	12159476
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedendtoend-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedendtoend-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedendtoend-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedendtoend-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam
+/mnt/sequence/jurban/base/miiko/yeast/data/belsky/gdna/mergebam/belsky2015-gdna-enhancedlocal-50bp-mergedreps.bam
+DONE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
