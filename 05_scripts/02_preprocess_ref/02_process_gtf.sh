@@ -128,3 +128,9 @@ if [ "$found_any" -eq 0 ]; then
 else
   echo "Done. Wrote per-class BED6 files to: $outdir"
 fi
+
+
+# Process the mRNA beds to get TSS and TES
+awk 'OFS="\t" { print $1, $2, $2+1, $4"_TSS", $5, $6 }' "${outdir}/sacCer3.ensGene.mRNA.bed" > "${outdir}/sacCer3.ensGene.mRNA_TSS.bed"
+awk 'OFS="\t" { print $1, $3, $3+1, $4"_TES", $5, $6 }' "${outdir}/sacCer3.ensGene.mRNA.bed" > "${outdir}/sacCer3.ensGene.mRNA_TES.bed"
+

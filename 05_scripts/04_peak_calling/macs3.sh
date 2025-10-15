@@ -17,7 +17,7 @@ fi
 
 BAMDIR="$PROJECT_ROOT/02_intermediate/bam_dedup"
 GSIZE=12e6
-QVALUE=0.5
+QVALUE=0.05
 OUTDIR="$PROJECT_ROOT/03_results/peaks/macs3_q$QVALUE"
 mkdir -p "$OUTDIR"
 
