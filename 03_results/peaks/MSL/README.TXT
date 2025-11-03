@@ -1,1 +1,0 @@
-The files were copied from directory /Users/miikosokka/Library/CloudStorage/Dropbox/gerbi/sequencing/lane-3/data/analysis_overlapplots/bedfiles

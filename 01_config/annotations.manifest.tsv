@@ -1,2 +1,0 @@
-name	build	source_path		dest_path
-sacCer3.ensGene.gtf.gz	sacCer3	https://hgdownload.soe.ucsc.edu/goldenPath/sacCer3/bigZips/genes/sacCer3.ensGene.gtf.gz		00_raw/ref/sacCer3/annotations

@@ -1,0 +1,1 @@
+These snapshots were manually exported from IGV.

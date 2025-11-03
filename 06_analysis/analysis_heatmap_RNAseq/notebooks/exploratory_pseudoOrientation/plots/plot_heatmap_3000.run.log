@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/Users/miikosokka/miniconda3/bin/computeMatrix", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/miikosokka/miniconda3/lib/python3.11/site-packages/deeptools/computeMatrix.py", line 428, in main
+    hm.computeMatrix(scores_file_list, args.regionsFileName, parameters, blackListFileName=args.blackListFileName, verbose=args.verbose, allArgs=args)
+  File "/Users/miikosokka/miniconda3/lib/python3.11/site-packages/deeptools/heatmapper.py", line 252, in computeMatrix
+    res, labels = mapReduce.mapReduce([score_file_list, parameters],
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/miikosokka/miniconda3/lib/python3.11/site-packages/deeptools/mapReduce.py", line 85, in mapReduce
+    bed_interval_tree = GTF(bedFile, defaultGroup=defaultGroup, transcriptID=transcriptID, exonID=exonID, transcript_id_designator=transcript_id_designator, keepExons=keepExons)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/miikosokka/miniconda3/lib/python3.11/site-packages/deeptoolsintervals/parse.py", line 584, in __init__
+    fp = openPossiblyCompressed(fname)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/miikosokka/miniconda3/lib/python3.11/site-packages/deeptoolsintervals/parse.py", line 102, in openPossiblyCompressed
+    with open(fname, "rb") as f:
+         ^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'temp_tSNS_rep1_peaks.bed'
+
+Matrix ready.
+Thu Oct 23 14:42:24 EDT 2025
+
+The given list of colors is too small, at least 4 colors are needed
+
+Thu Oct 23 14:44:10 EDT 2025
+Done. Heatmaps in: plots
+Thu Oct 23 14:45:19 EDT 2025
+Done. Heatmaps in: plots

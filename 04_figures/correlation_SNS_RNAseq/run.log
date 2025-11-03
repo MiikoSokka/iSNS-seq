@@ -1,0 +1,38 @@
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 6479
+# sd(Z1)=0.959452081615187 sd(Z2)=0.96142854168892
+Warning messages:
+1: Removed 8 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 8 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 6472
+# sd(Z1)=0.984510307228142 sd(Z2)=0.958153233671482
+Warning messages:
+1: Removed 8 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 8 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 6474
+# sd(Z1)=0.913899333423081 sd(Z2)=0.959696357221063
+Warning messages:
+1: Removed 9 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 9 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 6482
+# sd(Z1)=0.889210049426991 sd(Z2)=0.96415489342767
+Warning messages:
+1: Removed 13 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 13 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+All done.

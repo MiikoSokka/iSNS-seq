@@ -1,0 +1,204 @@
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.953371710024602 sd(Z2)=0.989103698911941
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=1.03586599691537 sd(Z2)=0.989103698911941
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.809952152275226 sd(Z2)=0.989103698911941
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.722160489388985 sd(Z2)=0.989103698911941
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1073
+# sd(Z1)=0.683081082705116 sd(Z2)=0.621036559633192
+Warning messages:
+1: Removed 2 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 2 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1074
+# sd(Z1)=0.609654201521998 sd(Z2)=0.642534104337118
+Warning messages:
+1: Removed 3 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 3 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1074
+# sd(Z1)=0.669261286506627 sd(Z2)=0.642534104337118
+Warning messages:
+1: Removed 3 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 3 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1074
+# sd(Z1)=0.62666107594746 sd(Z2)=0.63478459414478
+Warning messages:
+1: Removed 3 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 3 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1076
+# sd(Z1)=1.13781794237282 sd(Z2)=1.06798665764453
+Warning messages:
+1: Removed 4 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 4 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1072
+# sd(Z1)=1.13471295354357 sd(Z2)=1.05050016804708
+Warning messages:
+1: Removed 3 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 3 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1073
+# sd(Z1)=1.11601381553034 sd(Z2)=1.05890338743581
+Warning messages:
+1: Removed 4 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 4 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1076
+# sd(Z1)=1.14620460233819 sd(Z2)=1.07030792999705
+Warning messages:
+1: Removed 6 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 6 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1084
+# sd(Z1)=0.78071136951926 sd(Z2)=0.806292485026661
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1083
+# sd(Z1)=0.707044116295485 sd(Z2)=0.800257265168018
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1083
+# sd(Z1)=0.660695892697346 sd(Z2)=0.800257265168018
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.746640497538514 sd(Z2)=0.812341289334872
+Warning messages:
+1: Removed 1 row containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 1 row containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1076
+# sd(Z1)=1.2337284344388 sd(Z2)=1.29010576256231
+Warning messages:
+1: Removed 2 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 2 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1073
+# sd(Z1)=1.35219700676092 sd(Z2)=1.28446736013738
+Warning messages:
+1: Removed 2 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 2 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1075
+# sd(Z1)=1.27952915647728 sd(Z2)=1.28479500863517
+Warning messages:
+1: Removed 2 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 2 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1077
+# sd(Z1)=1.16726490826103 sd(Z2)=1.28954958558776
+Warning messages:
+1: Removed 2 rows containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 2 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+Running regression and plotting for tSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.833007014952268 sd(Z2)=0.782744185086401
+Running regression and plotting for tSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.833739352357104 sd(Z2)=0.782744185086401
+Running regression and plotting for iSNS_rep1
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1084
+# sd(Z1)=0.753426739846209 sd(Z2)=0.78073191274917
+Running regression and plotting for iSNS_rep2
+Warning message:
+package ‘ggplot2’ was built under R version 4.3.3 
+# Rows after join: 1085
+# sd(Z1)=0.753249633232358 sd(Z2)=0.782744185086401
+Warning messages:
+1: Removed 1 row containing non-finite outside the scale range (`stat_smooth()`). 
+2: Removed 1 row containing missing values or values outside the scale range
+(`geom_point()`). 
+All done.
+./run_plotting.sh: line 46: temp: unbound variable
+./run_plotting.sh: line 46: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/05_scripts/tools/plot_XvsY.R: Permission denied
+Error: Error: Input file must have at least two columns with headers.
+Execution halted
+Error: Error: Input file must have at least two columns with headers.
+Execution halted
+Warning message:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information. 
+Plot saved to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_SNS_RNAseq_byLength/tSNS_rep1.png 
+Warning message:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information. 
+Plot saved to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_SNS_RNAseq_byLength/tSNS_rep2.png 
+Warning message:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information. 
+Plot saved to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_SNS_RNAseq_byLength/iSNS_rep1.png 
+Warning message:
+`aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information. 
+Plot saved to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_SNS_RNAseq_byLength/iSNS_rep2.png 
+All done.

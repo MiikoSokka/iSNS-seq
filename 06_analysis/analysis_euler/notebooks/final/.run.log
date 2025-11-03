@@ -1,0 +1,1381 @@
+Error in library(optparse) : there is no package called ‘optparse’
+Calls: suppressPackageStartupMessages -> withCallingHandlers -> library
+Execution halted
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘eulerr’ was built under R version 4.3.3 
+4: package ‘igraph’ was built under R version 4.3.3 
+Warning message:
+`clusters()` was deprecated in igraph 2.0.0.
+ℹ Please use `components()` instead. 
+null device 
+          1 
+Error in area(fit, by = "union") : could not find function "area"
+Execution halted
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘eulerr’ was built under R version 4.3.3 
+4: package ‘igraph’ was built under R version 4.3.3 
+null device 
+          1 
+
+== Euler (component-based) counts ==
+  region n_components union_percent
+1      A          619         20.16
+2      B         2041         66.48
+3      C          410         13.36
+4    A&B            0          0.00
+5    A&C            0          0.00
+6    B&C            0          0.00
+7  A&B&C            0          0.00
+
+== Element-wise overlaps vs knowns ==
+# A tibble: 2 × 4
+  set   n_elements overlap_with_known PPV_vs_known
+  <chr>      <int>              <int>        <dbl>
+1 iSNS         619                140        22.6 
+2 tSNS        2041                 24         1.18
+
+== Sensitivity (knowns hit) ==
+# A tibble: 2 × 2
+  metric                    value_percent
+  <chr>                             <dbl>
+1 Sensitivity_vs_known_iSNS         25.4 
+2 Sensitivity_vs_known_tSNS          5.12
+Error: object 'out_tsv' not found
+Execution halted
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+Error in rbind(deparse.level, ...) : 
+  numbers of columns of arguments do not match
+Calls: rbind ... standardGeneric -> eval -> eval -> eval -> rbind -> rbind
+Execution halted
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+
+== Euler (component-based) counts ==
+      region n_components union_percent
+A          A          255         11.86
+B          B         1375         63.95
+C          C          294         13.67
+A&B      A&B          110          5.12
+A&C      A&C           76          3.53
+B&C      B&C           10          0.47
+A&B&C  A&B&C           30          1.40
+
+== Element-wise overlaps vs knowns ==
+# A tibble: 2 × 4
+  set   n_elements overlap_with_known PPV_vs_known
+  <chr>      <int>              <int>        <dbl>
+1 iSNS         619                140        22.6 
+2 tSNS        2041                 24         1.18
+
+== Sensitivity (knowns hit) ==
+# A tibble: 2 × 2
+  metric                    value_percent
+  <chr>                             <dbl>
+1 Sensitivity_vs_known_iSNS         25.4 
+2 Sensitivity_vs_known_tSNS          5.12
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.euler.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.summary.tsv
+
+Notes:
+ - Euler counts are symmetric (connected genomic loci) to avoid double-counting tangled clusters.
+ - PPV/SN are element-wise (bedtools -u style).
+ - Summits extended by ±200 bp; knowns use midpoints.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.euler.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/euler_SNS_confirmedORI.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+Execution halted
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts are symmetric by connected locus (avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style):
+     precision(row→col)=|row∩col|/|row|, recall(row captured by col)=|row∩col|/|col|,
+     jaccard=|∩|/(|row|+|col|-|∩|). Percent values are shown in the TSV.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+
+Done. Outputs written with prefix: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS
+ - Post-extension BEDs per set: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.<SET>.extended.bed
+ - Intersect BEDs for each combo (both .atleast and .exact)
+ - pairwise_counts.tsv, combo_counts.tsv, set_sizes.tsv
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - All inputs are extended by ±200 bp.
+ - Euler counts and BEDs are by connected locus (component unions; avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style).
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - All inputs are extended by ±200 bp.
+ - Euler counts and BEDs are by connected locus (component unions; avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style).
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (counts) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plot: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - All inputs are extended by ±200 bp.
+ - Euler counts and BEDs are by connected locus (component unions; avoid double-counting clusters).
+ - Pairwise tables use element-wise counts (bedtools -u style).
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           72          3.88
+B             B          176          9.48
+C             C          821         44.23
+D             D          100          5.39
+A&B         A&B           83          4.47
+A&C         A&C           18          0.97
+A&D         A&D            4          0.22
+B&C         B&C           22          1.19
+B&D         B&D            2          0.11
+C&D         C&D          464         25.00
+A&B&C     A&B&C           30          1.62
+A&B&D     A&B&D            6          0.32
+A&C&D     A&C&D           15          0.81
+B&C&D     B&C&D           15          0.81
+A&B&C&D A&B&C&D           28          1.51
+
+== Set sizes (post-extension) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           144     iSNS2     iSNS1
+3   C   A            86     tSNS1     iSNS1
+4   D   A            48     tSNS2     iSNS1
+5   A   B           145     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B            84     tSNS1     iSNS2
+8   D   B            45     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - All inputs are converted to midpoints, then extended by ±200 bp.
+ - Euler counts, plots, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+ - Pairwise overlap matrix is provided only as a diagnostic and is not used for the Euler plot.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+Usage: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My~+~Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/05_scripts/tools/euler_overlaps.R [options]
+
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My~+~Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/05_scripts/tools/euler_overlaps.R: error: Error in getopt(spec = spec, opt = args) : long flag "extend" is invalid
+
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+         region n_components union_percent
+A             A           54          3.11
+B             B          157          9.03
+C             C          759         43.67
+D             D           64          3.68
+A&B         A&B           63          3.62
+A&C         A&C           15          0.86
+A&D         A&D            1          0.06
+B&C         B&C           17          0.98
+B&D         B&D            2          0.12
+C&D         C&D          465         26.75
+A&B&C     A&B&C           44          2.53
+A&B&D     A&B&D            2          0.12
+A&C&D     A&C&D           22          1.27
+B&C&D     B&C&D           29          1.67
+A&B&C&D A&B&C&D           44          2.53
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C tSNS1   C       1417
+D tSNS2   D        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A           116     tSNS1     iSNS1
+4   D   A            65     tSNS2     iSNS1
+5   A   B           161     iSNS1     iSNS2
+6   B   B           362     iSNS2     iSNS2
+7   C   B           128     tSNS1     iSNS2
+8   D   B            73     tSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/SNS/euler_iSNS_vs_tSNS.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_tSNS.region.A.bed
+ - euler_iSNS_vs_tSNS.region.B.bed
+ - euler_iSNS_vs_tSNS.region.C.bed
+ - euler_iSNS_vs_tSNS.region.D.bed
+ - euler_iSNS_vs_tSNS.region.A_B.bed
+ - euler_iSNS_vs_tSNS.region.A_C.bed
+ - euler_iSNS_vs_tSNS.region.A_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C.bed
+ - euler_iSNS_vs_tSNS.region.B_D.bed
+ - euler_iSNS_vs_tSNS.region.C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C.bed
+ - euler_iSNS_vs_tSNS.region.A_B_D.bed
+ - euler_iSNS_vs_tSNS.region.A_C_D.bed
+ - euler_iSNS_vs_tSNS.region.B_C_D.bed
+ - euler_iSNS_vs_tSNS.region.A_B_C_D.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+    region n_components union_percent
+A        A          840         57.18
+B        B           69          4.70
+A&B    A&B          560         38.12
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A tSNS1   A       1417
+B tSNS2   B        635
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   A   B           577     tSNS1     tSNS2
+4   B   B           635     tSNS2     tSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_tSNS/euler_rep1_vs_rep2.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_tSNS/euler_rep1_vs_rep2.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_tSNS/euler_rep1_vs_rep2.summary.tsv
+Saved BEDs (exact regions):
+ - euler_rep1_vs_rep2.region.A.bed
+ - euler_rep1_vs_rep2.region.B.bed
+ - euler_rep1_vs_rep2.region.A_B.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+    region n_components union_percent
+A        A           97         21.18
+B        B          208         45.41
+A&B    A&B          153         33.41
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   A   B           161     iSNS1     iSNS2
+4   B   B           362     iSNS2     iSNS2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_iSNS/euler_rep1_vs_rep2.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_iSNS/euler_rep1_vs_rep2.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/replicates_iSNS/euler_rep1_vs_rep2.summary.tsv
+Saved BEDs (exact regions):
+ - euler_rep1_vs_rep2.region.A.bed
+ - euler_rep1_vs_rep2.region.B.bed
+ - euler_rep1_vs_rep2.region.A_B.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.

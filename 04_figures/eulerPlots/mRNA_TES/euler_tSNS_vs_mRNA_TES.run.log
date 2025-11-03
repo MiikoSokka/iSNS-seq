@@ -1,0 +1,60 @@
+---- Wed Oct 22 09:27:16 EDT 2025 :: tSNS vs mRNA_TES ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.mRNA_TES.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES/euler_tSNS_vs_mRNA_TES
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          600          8.06
+B          B           52          0.70
+C          C         5977         80.27
+A&B      A&B          292          3.92
+A&C      A&C          240          3.22
+B&C      B&C           17          0.23
+A&B&C  A&B&C          268          3.60
+
+== Set sizes (input intervals; no midpoint conversion) ==
+       set key n_elements
+A    tSNS1   A       1417
+B    tSNS2   B        635
+C mRNA_TES   C       6570
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A           493  mRNA_TES     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B           267  mRNA_TES     tSNS2
+7   A   C           447     tSNS1  mRNA_TES
+8   B   C           236     tSNS2  mRNA_TES
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES/euler_tSNS_vs_mRNA_TES.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES/euler_tSNS_vs_mRNA_TES.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES/euler_tSNS_vs_mRNA_TES.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_mRNA_TES.region.A.bed
+ - euler_tSNS_vs_mRNA_TES.region.B.bed
+ - euler_tSNS_vs_mRNA_TES.region.C.bed
+ - euler_tSNS_vs_mRNA_TES.region.A_B.bed
+ - euler_tSNS_vs_mRNA_TES.region.A_C.bed
+ - euler_tSNS_vs_mRNA_TES.region.B_C.bed
+ - euler_tSNS_vs_mRNA_TES.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/mRNA_TES/euler_tSNS_vs_mRNA_TES

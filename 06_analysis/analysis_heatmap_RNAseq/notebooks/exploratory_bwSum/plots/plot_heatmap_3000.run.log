@@ -1,0 +1,18 @@
+usage: bigwigCompare -b1 sample1.bw -b2 sample2.bw -o log2.bw
+help: bigwigCompare -h / bigwigCompare --help
+bigwigCompare: error: argument --operation: invalid choice: 'sum' (choose from 'log2', 'ratio', 'subtract', 'add', 'mean', 'reciprocal_ratio', 'first', 'second')
+
+Matrix ready.
+Thu Oct 23 14:55:35 EDT 2025
+Thu Oct 23 14:55:39 EDT 2025
+Done. Heatmaps in: plots
+
+Matrix ready.
+Thu Oct 23 15:23:52 EDT 2025
+Thu Oct 23 15:23:56 EDT 2025
+Done. Heatmaps in: plots
+
+Matrix ready.
+Thu Oct 23 15:28:06 EDT 2025
+Thu Oct 23 15:28:11 EDT 2025
+Done. Heatmaps in: plots

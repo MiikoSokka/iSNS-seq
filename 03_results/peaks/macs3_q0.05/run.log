@@ -1,0 +1,194 @@
+[iSNS_rep2]
+[main_samview] region "01_callPeaks_macs3_q05.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "02_callPeaks_macs3_q5.sh.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "20_shufflePeaks.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "21_convertBdgtoBw.sh" specifies an invalid region or unknown reference. Continue anyway.
+INFO  @ 24 Oct 2025 10:39:38: [31 MB] 
+# Command line: callpeak -t temp.bam --outdir /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05 -f BAMPE --mfold 2 100 -n iSNS_rep2 --bdg --gsize 12e6 -q 0.05
+# ARGUMENTS LIST:
+# name = iSNS_rep2
+# format = BAMPE
+# ChIP-seq file = ['temp.bam']
+# control file = None
+# effective genome size = 1.20e+07
+# band width = 300
+# model fold = [2, 100]
+# qvalue cutoff = 5.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+ 
+INFO  @ 24 Oct 2025 10:39:38: [31 MB] #1 read fragment files... 
+INFO  @ 24 Oct 2025 10:39:38: [31 MB] #1 read treatment fragments... 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] 915328 fragments have been read. 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] #1 mean fragment size is determined as 239.1 bp from treatment 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] #1 fragment size = 239.1 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] #1  total fragments in treatment: 915328 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] #1 user defined the maximum fragments... 
+INFO  @ 24 Oct 2025 10:39:40: [64 MB] #1 filter out redundant fragments by allowing at most 1 identical fragment(s) 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #1  fragments after filtering in treatment: 914069 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #1  Redundant rate of treatment: 0.00 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #1 finished! 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #2 Build Peak Model... 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #2 Skipped... 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #3 Call peaks... 
+INFO  @ 24 Oct 2025 10:39:41: [65 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 24 Oct 2025 10:39:45: [155 MB] #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ 24 Oct 2025 10:39:45: [155 MB] #3   Write bedGraph files for treatment pileup (after scaling if necessary)... iSNS_rep2_treat_pileup.bdg 
+INFO  @ 24 Oct 2025 10:39:45: [155 MB] #3   Write bedGraph files for control lambda (after scaling if necessary)... iSNS_rep2_control_lambda.bdg 
+INFO  @ 24 Oct 2025 10:39:45: [155 MB] #3   Pileup will be based on sequencing depth in treatment. 
+INFO  @ 24 Oct 2025 10:39:45: [155 MB] #3 Call peaks for each chromosome... 
+INFO  @ 24 Oct 2025 10:39:47: [156 MB] #4 Write output xls file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.xls 
+INFO  @ 24 Oct 2025 10:39:47: [156 MB] #4 Write peak in narrowPeak format file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak 
+INFO  @ 24 Oct 2025 10:39:47: [156 MB] #4 Write summits bed file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_summits.bed 
+INFO  @ 24 Oct 2025 10:39:47: [156 MB] Done! 
+[iSNS_rep1]
+[main_samview] region "01_callPeaks_macs3_q05.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "02_callPeaks_macs3_q5.sh.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "20_shufflePeaks.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "21_convertBdgtoBw.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "temp.bam" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "tmp_b_c.txt" specifies an invalid region or unknown reference. Continue anyway.
+INFO  @ 24 Oct 2025 10:39:52: [30 MB] 
+# Command line: callpeak -t temp.bam --outdir /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05 -f BAMPE --mfold 2 100 -n iSNS_rep1 --bdg --gsize 12e6 -q 0.05
+# ARGUMENTS LIST:
+# name = iSNS_rep1
+# format = BAMPE
+# ChIP-seq file = ['temp.bam']
+# control file = None
+# effective genome size = 1.20e+07
+# band width = 300
+# model fold = [2, 100]
+# qvalue cutoff = 5.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+ 
+INFO  @ 24 Oct 2025 10:39:52: [30 MB] #1 read fragment files... 
+INFO  @ 24 Oct 2025 10:39:52: [30 MB] #1 read treatment fragments... 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] 564768 fragments have been read. 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] #1 mean fragment size is determined as 222.6 bp from treatment 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] #1 fragment size = 222.6 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] #1  total fragments in treatment: 564768 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] #1 user defined the maximum fragments... 
+INFO  @ 24 Oct 2025 10:39:53: [66 MB] #1 filter out redundant fragments by allowing at most 1 identical fragment(s) 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #1  fragments after filtering in treatment: 563770 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #1  Redundant rate of treatment: 0.00 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #1 finished! 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #2 Build Peak Model... 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #2 Skipped... 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #3 Call peaks... 
+INFO  @ 24 Oct 2025 10:39:54: [66 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 24 Oct 2025 10:39:57: [101 MB] #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ 24 Oct 2025 10:39:57: [101 MB] #3   Write bedGraph files for treatment pileup (after scaling if necessary)... iSNS_rep1_treat_pileup.bdg 
+INFO  @ 24 Oct 2025 10:39:57: [101 MB] #3   Write bedGraph files for control lambda (after scaling if necessary)... iSNS_rep1_control_lambda.bdg 
+INFO  @ 24 Oct 2025 10:39:57: [101 MB] #3   Pileup will be based on sequencing depth in treatment. 
+INFO  @ 24 Oct 2025 10:39:57: [101 MB] #3 Call peaks for each chromosome... 
+INFO  @ 24 Oct 2025 10:39:58: [103 MB] #4 Write output xls file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.xls 
+INFO  @ 24 Oct 2025 10:39:58: [103 MB] #4 Write peak in narrowPeak format file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak 
+INFO  @ 24 Oct 2025 10:39:58: [103 MB] #4 Write summits bed file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_summits.bed 
+INFO  @ 24 Oct 2025 10:39:58: [103 MB] Done! 
+[tSNS_rep2]
+[main_samview] region "01_callPeaks_macs3_q05.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "02_callPeaks_macs3_q5.sh.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "20_shufflePeaks.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "21_convertBdgtoBw.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "temp.bam" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "tmp_b_c.txt" specifies an invalid region or unknown reference. Continue anyway.
+INFO  @ 24 Oct 2025 10:40:02: [32 MB] 
+# Command line: callpeak -t temp.bam --outdir /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05 -f BAMPE --mfold 2 100 -n tSNS_rep2 --bdg --gsize 12e6 -q 0.05
+# ARGUMENTS LIST:
+# name = tSNS_rep2
+# format = BAMPE
+# ChIP-seq file = ['temp.bam']
+# control file = None
+# effective genome size = 1.20e+07
+# band width = 300
+# model fold = [2, 100]
+# qvalue cutoff = 5.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+ 
+INFO  @ 24 Oct 2025 10:40:02: [32 MB] #1 read fragment files... 
+INFO  @ 24 Oct 2025 10:40:02: [32 MB] #1 read treatment fragments... 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] 460408 fragments have been read. 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] #1 mean fragment size is determined as 238.6 bp from treatment 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] #1 fragment size = 238.6 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] #1  total fragments in treatment: 460408 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] #1 user defined the maximum fragments... 
+INFO  @ 24 Oct 2025 10:40:03: [64 MB] #1 filter out redundant fragments by allowing at most 1 identical fragment(s) 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #1  fragments after filtering in treatment: 458537 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #1  Redundant rate of treatment: 0.00 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #1 finished! 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #2 Build Peak Model... 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #2 Skipped... 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #3 Call peaks... 
+INFO  @ 24 Oct 2025 10:40:04: [64 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 24 Oct 2025 10:40:07: [137 MB] #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ 24 Oct 2025 10:40:07: [137 MB] #3   Write bedGraph files for treatment pileup (after scaling if necessary)... tSNS_rep2_treat_pileup.bdg 
+INFO  @ 24 Oct 2025 10:40:07: [137 MB] #3   Write bedGraph files for control lambda (after scaling if necessary)... tSNS_rep2_control_lambda.bdg 
+INFO  @ 24 Oct 2025 10:40:07: [137 MB] #3   Pileup will be based on sequencing depth in treatment. 
+INFO  @ 24 Oct 2025 10:40:07: [137 MB] #3 Call peaks for each chromosome... 
+INFO  @ 24 Oct 2025 10:40:07: [139 MB] #4 Write output xls file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.xls 
+INFO  @ 24 Oct 2025 10:40:07: [139 MB] #4 Write peak in narrowPeak format file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak 
+INFO  @ 24 Oct 2025 10:40:07: [139 MB] #4 Write summits bed file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_summits.bed 
+INFO  @ 24 Oct 2025 10:40:07: [139 MB] Done! 
+[tSNS_rep1]
+[main_samview] region "01_callPeaks_macs3_q05.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "02_callPeaks_macs3_q5.sh.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "20_shufflePeaks.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "21_convertBdgtoBw.sh" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "temp.bam" specifies an invalid region or unknown reference. Continue anyway.
+[main_samview] region "tmp_b_c.txt" specifies an invalid region or unknown reference. Continue anyway.
+INFO  @ 24 Oct 2025 10:40:15: [32 MB] 
+# Command line: callpeak -t temp.bam --outdir /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05 -f BAMPE --mfold 2 100 -n tSNS_rep1 --bdg --gsize 12e6 -q 0.05
+# ARGUMENTS LIST:
+# name = tSNS_rep1
+# format = BAMPE
+# ChIP-seq file = ['temp.bam']
+# control file = None
+# effective genome size = 1.20e+07
+# band width = 300
+# model fold = [2, 100]
+# qvalue cutoff = 5.00e-02
+# The maximum gap between significant sites is assigned as the read length/tag size.
+# The minimum length of peaks is assigned as the predicted fragment length "d".
+# Larger dataset will be scaled towards smaller dataset.
+# Range for calculating regional lambda is: 10000 bps
+# Broad region calling is off
+# Paired-End mode is on
+ 
+INFO  @ 24 Oct 2025 10:40:15: [32 MB] #1 read fragment files... 
+INFO  @ 24 Oct 2025 10:40:15: [32 MB] #1 read treatment fragments... 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] 777272 fragments have been read. 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1 mean fragment size is determined as 231.1 bp from treatment 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1 fragment size = 231.1 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1  total fragments in treatment: 777272 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1 user defined the maximum fragments... 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1 filter out redundant fragments by allowing at most 1 identical fragment(s) 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1  fragments after filtering in treatment: 776232 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1  Redundant rate of treatment: 0.00 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #1 finished! 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #2 Build Peak Model... 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #2 Skipped... 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #3 Call peaks... 
+INFO  @ 24 Oct 2025 10:40:17: [68 MB] #3 Pre-compute pvalue-qvalue table... 
+INFO  @ 24 Oct 2025 10:40:22: [134 MB] #3 In the peak calling step, the following will be performed simultaneously: 
+INFO  @ 24 Oct 2025 10:40:22: [134 MB] #3   Write bedGraph files for treatment pileup (after scaling if necessary)... tSNS_rep1_treat_pileup.bdg 
+INFO  @ 24 Oct 2025 10:40:22: [134 MB] #3   Write bedGraph files for control lambda (after scaling if necessary)... tSNS_rep1_control_lambda.bdg 
+INFO  @ 24 Oct 2025 10:40:22: [134 MB] #3   Pileup will be based on sequencing depth in treatment. 
+INFO  @ 24 Oct 2025 10:40:22: [134 MB] #3 Call peaks for each chromosome... 
+INFO  @ 24 Oct 2025 10:40:23: [143 MB] #4 Write output xls file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.xls 
+INFO  @ 24 Oct 2025 10:40:23: [143 MB] #4 Write peak in narrowPeak format file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak 
+INFO  @ 24 Oct 2025 10:40:23: [143 MB] #4 Write summits bed file... /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_summits.bed 
+INFO  @ 24 Oct 2025 10:40:23: [143 MB] Done! 

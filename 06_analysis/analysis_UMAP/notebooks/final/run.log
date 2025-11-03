@@ -1,0 +1,29 @@
+[Thu Oct 23 07:36:46 EDT 2025] Compiling feature file...
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3_ARS_oridb_confirmed.midpoints.bed
+sacCer3_ARS_oridb_confirmed
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.mRNA_TES.midpoints.bed
+sacCer3.ensGene.mRNA_TES
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.mRNA_TSS.midpoints.bed
+sacCer3.ensGene.mRNA_TSS
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.ncRNA.midpoints.bed
+sacCer3.ensGene.ncRNA
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.snoRNA.midpoints.bed
+sacCer3.ensGene.snoRNA
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.tRNA.midpoints.bed
+sacCer3.ensGene.tRNA
+/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.G4motifs.midpoints.bed
+sacCer3.G4motifs
+[Thu Oct 23 07:36:46 EDT 2025] Building the feature matrix...
+[Thu Oct 23 07:36:46 EDT 2025] Processing file /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak...
+[Thu Oct 23 07:36:46 EDT 2025] Processing file /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak...
+[Thu Oct 23 07:36:46 EDT 2025] Processing file /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak...
+[Thu Oct 23 07:36:47 EDT 2025] Processing file /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak...
+[Thu Oct 23 07:36:47 EDT 2025] Feature matrix files generated
+The following counts are found in the 'feature_name' field:
+sacCer3.G4motifs: 668
+sacCer3.ensGene.tRNA: 299
+sacCer3.ensGene.ncRNA: 18
+sacCer3_ARS_oridb_confirmed: 410
+sacCer3.ensGene.mRNA_TSS: 6600
+sacCer3.ensGene.snoRNA: 77
+sacCer3.ensGene.mRNA_TES: 6600

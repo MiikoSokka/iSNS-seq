@@ -66,4 +66,4 @@ function chrmap(c,   n) {
 
   if (chrom != "" && start <= end && end > 0)
     print chrom, start, end, name, score, strand
-}' "$INDIR/G4/DatasetS1.TXT" > "$INDIR"/sacCer1_G4motifs.bed
+}' "$INDIR/G4/DatasetS1.TXT" > "$INDIR"/sacCer1.G4motifs.bed

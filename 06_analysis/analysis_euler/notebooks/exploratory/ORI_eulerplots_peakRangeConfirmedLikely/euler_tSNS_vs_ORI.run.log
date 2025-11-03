@@ -1,0 +1,60 @@
+---- Tue Oct 21 14:05:59 EDT 2025 :: tSNS vs ORI ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    tempKNOWN
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely/euler_tSNS_vs_ORI
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          779         40.66
+B          B           59          3.08
+C          C          467         24.37
+A&B      A&B          461         24.06
+A&C      A&C           53          2.77
+B&C      B&C            6          0.31
+A&B&C  A&B&C           91          4.75
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A tSNS1   A       1417
+B tSNS2   B        635
+C   ORI   C        626
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A           139       ORI     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B            95       ORI     tSNS2
+7   A   C           154     tSNS1       ORI
+8   B   C           105     tSNS2       ORI
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely/euler_tSNS_vs_ORI.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely/euler_tSNS_vs_ORI.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely/euler_tSNS_vs_ORI.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI.region.A.bed
+ - euler_tSNS_vs_ORI.region.B.bed
+ - euler_tSNS_vs_ORI.region.C.bed
+ - euler_tSNS_vs_ORI.region.A_B.bed
+ - euler_tSNS_vs_ORI.region.A_C.bed
+ - euler_tSNS_vs_ORI.region.B_C.bed
+ - euler_tSNS_vs_ORI.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_euler/notebooks/exploratory/ORI_eulerplots_peakRangeConfirmedLikely/euler_tSNS_vs_ORI

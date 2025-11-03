@@ -11,6 +11,7 @@ import os
 from typing import Dict, Iterable, Optional, Tuple, List
 import pandas as pd
 import matplotlib.pyplot as plt
+import numpy as np
 
 # ------------------------
 # Helpers
@@ -60,7 +61,7 @@ def plot_metric_curves(
     linewidth: float = 1.7,
     figsize: Tuple[int, int] = (9, 7),
     legend_ncol: int = 1,
-    ylim: Optional[Tuple[float, float]] = (0, 100),
+    ylim: Optional[Tuple[float, float]] = (0, 105),
     xlim: Optional[Tuple[float, float]] = None,
     colors: Optional[List[str]] = None,
 ) -> plt.Axes:
@@ -100,6 +101,13 @@ def plot_metric_curves(
     if xlim is not None:
         ax.set_xlim(*xlim)
 
+    # These lines control the grey horizontal lines and x axis ticks
+    xmin, xmax = ax.get_xlim()
+    for yline in np.arange(10, 100, 10):
+        ax.axhline(y=yline, color='grey', linestyle='-', linewidth=0.5, alpha=0.5)
+    ax.set_xticks(np.arange(0, xmax + 1, 250))
+
+ 
     # Legend below plot
     leg = ax.legend(
         loc='upper center',
@@ -134,7 +142,7 @@ def plot_sn_curves(
         results=sn_results,
         metric_col="Overlap_Percentage",
         xlabel="Total ranked peaks",
-        ylabel="Sensitivity/recall (%)",
+        ylabel="Sensitivity (recall) (%)",
         title=title,
         outpath=outpath,
         **kwargs
@@ -151,7 +159,7 @@ def plot_ppv_curves(
         results=ppv_results,
         metric_col="Overlap_Percentage",
         xlabel="Total ranked peaks",
-        ylabel="Positive predictive value/precision (%)",
+        ylabel="Positive predictive value (precision) (%)",
         title=title,
         outpath=outpath,
         **kwargs

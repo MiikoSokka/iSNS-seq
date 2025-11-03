@@ -1,0 +1,60 @@
+---- Wed Oct 22 09:25:54 EDT 2025 :: tSNS vs G4 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3_G4motifs.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4/euler_tSNSG4
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          800         39.72
+B          B           66          3.28
+C          C          545         27.06
+A&B      A&B          525         26.07
+A&C      A&C           40          1.99
+B&C      B&C            3          0.15
+A&B&C  A&B&C           35          1.74
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A tSNS1   A       1417
+B tSNS2   B        635
+C    G4   C        636
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            78        G4     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B            38        G4     tSNS2
+7   A   C            68     tSNS1        G4
+8   B   C            32     tSNS2        G4
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4/euler_tSNSG4.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4/euler_tSNSG4.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4/euler_tSNSG4.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNSG4.region.A.bed
+ - euler_tSNSG4.region.B.bed
+ - euler_tSNSG4.region.C.bed
+ - euler_tSNSG4.region.A_B.bed
+ - euler_tSNSG4.region.A_C.bed
+ - euler_tSNSG4.region.B_C.bed
+ - euler_tSNSG4.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/G4/euler_tSNSG4
