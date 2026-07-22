@@ -1,0 +1,17 @@
+figure_path: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/heatmap_SNSoverORI_efficiencyQuartiles/heatmap_SNSoverORI_efficiencyQuartiles_5000bp.png
+figure_sha256: 44975f4196e71ccf75e3873b6040be2bc6f5386e09808295a450952e1cb6fccc
+generated_at: 2026-07-17T10:40:23Z
+user: miikosokka
+host: Miikos-MacBook-Air-6
+os: Darwin 25.5.0 Darwin Kernel Version 25.5.0: Mon Apr 27 20:40:51 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8112
+cpu: Apple M2
+project_root: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+script_path: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_hawkins/heatmaps/generate_heatmaps_referencepoint.sh
+git_root: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+git_branch: main
+git_commit: c2f5193-dirty
+conda_env: base
+python: /Users/miikosokka/miniconda3/bin/python | Python 3.11.6
+R: /usr/local/bin/R | R version 4.3.2 (2023-10-31) -- "Eye Holes"
+notes: 
+deeptools: plotHeatmap 3.5.4.post1

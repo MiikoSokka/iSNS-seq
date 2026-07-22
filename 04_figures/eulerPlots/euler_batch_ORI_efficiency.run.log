@@ -1,0 +1,607 @@
+== Mon Jul 20 14:48:00 EEST 2026 :: Starting Euler grid ==
+PROJECT_ROOT: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+PEAK_DIR:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05
+KNOWN_DIR:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_efficiency_hawkins_smith/hawkins_timecourse/efficiency_quartiles
+---- Mon Jul 20 14:48:00 EEST 2026 :: iSNS vs ORI ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_efficiency_hawkins_smith/hawkins_timecourse/efficiency_quartiles/sacCer3_ARS_oridb_confirmed_efficiency_Q4.midpoints.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A           92         18.51
+B          B          194         39.03
+C          C           39          7.85
+A&B      A&B          128         25.75
+A&C      A&C            5          1.01
+B&C      B&C           14          2.82
+A&B&C  A&B&C           25          5.03
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A iSNS1   A        258
+B iSNS2   B        362
+C   ORI   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A            23       ORI     iSNS1
+4   A   B           161     iSNS1     iSNS2
+5   B   B           362     iSNS2     iSNS2
+6   C   B            38       ORI     iSNS2
+7   A   C            23     iSNS1       ORI
+8   B   C            38     iSNS2       ORI
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_ORI_efficiency.region.A.bed
+ - euler_iSNS_vs_ORI_efficiency.region.B.bed
+ - euler_iSNS_vs_ORI_efficiency.region.C.bed
+ - euler_iSNS_vs_ORI_efficiency.region.A_B.bed
+ - euler_iSNS_vs_ORI_efficiency.region.A_C.bed
+ - euler_iSNS_vs_ORI_efficiency.region.B_C.bed
+ - euler_iSNS_vs_ORI_efficiency.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency
+---- Mon Jul 20 14:48:06 EEST 2026 :: tSNS vs ORI ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_efficiency_hawkins_smith/hawkins_timecourse/efficiency_quartiles/sacCer3_ARS_oridb_confirmed_efficiency_Q4.midpoints.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          838         54.56
+B          B           69          4.49
+C          C           67          4.36
+A&B      A&B          546         35.55
+A&C      A&C            2          0.13
+B&C      B&C            0          0.00
+A&B&C  A&B&C           14          0.91
+
+== Set sizes (input intervals; no midpoint conversion) ==
+    set key n_elements
+A tSNS1   A       1417
+B tSNS2   B        635
+C   ORI   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            14       ORI     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B            12       ORI     tSNS2
+7   A   C            14     tSNS1       ORI
+8   B   C            12     tSNS2       ORI
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI_efficiency.region.A.bed
+ - euler_tSNS_vs_ORI_efficiency.region.B.bed
+ - euler_tSNS_vs_ORI_efficiency.region.C.bed
+ - euler_tSNS_vs_ORI_efficiency.region.A_B.bed
+ - euler_tSNS_vs_ORI_efficiency.region.A_C.bed
+ - euler_tSNS_vs_ORI_efficiency.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency
+== Mon Jul 20 14:48:11 EEST 2026 :: Finished Euler grid ==
+== Mon Jul 20 16:01:19 EEST 2026 :: Starting Euler grid ==
+PROJECT_ROOT: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+PEAK_DIR:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05
+KNOWN_DIR:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_efficiency_hawkins_smith/hawkins_timecourse/efficiency_quartiles
+---- Mon Jul 20 16:01:19 EEST 2026 :: iSNS vs ORI efficiency Q1 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q1.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q1
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A           96         18.05
+B          B          207         38.91
+C          C           74         13.91
+A&B      A&B          147         27.63
+A&C      A&C            1          0.19
+B&C      B&C            1          0.19
+A&B&C  A&B&C            6          1.13
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  iSNS1   A        258
+B  iSNS2   B        362
+C ORI_Q1   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A             6    ORI_Q1     iSNS1
+4   A   B           161     iSNS1     iSNS2
+5   B   B           362     iSNS2     iSNS2
+6   C   B             7    ORI_Q1     iSNS2
+7   A   C             6     iSNS1    ORI_Q1
+8   B   C             7     iSNS2    ORI_Q1
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q1.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q1.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q1.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.A.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.A_B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.A_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.B_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q1.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q1
+---- Mon Jul 20 16:01:24 EEST 2026 :: iSNS vs ORI efficiency Q2 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q2.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q2
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A           93         18.06
+B          B          205         39.81
+C          C           57         11.07
+A&B      A&B          135         26.21
+A&C      A&C            4          0.78
+B&C      B&C            3          0.58
+A&B&C  A&B&C           18          3.50
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  iSNS1   A        258
+B  iSNS2   B        362
+C ORI_Q2   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A            21    ORI_Q2     iSNS1
+4   A   B           161     iSNS1     iSNS2
+5   B   B           362     iSNS2     iSNS2
+6   C   B            21    ORI_Q2     iSNS2
+7   A   C            22     iSNS1    ORI_Q2
+8   B   C            21     iSNS2    ORI_Q2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q2.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q2.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q2.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.A.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.A_B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.A_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.B_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q2.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q2
+---- Mon Jul 20 16:01:29 EEST 2026 :: iSNS vs ORI efficiency Q3 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q3.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q3
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A           87          17.4
+B          B          196          39.2
+C          C           42           8.4
+A&B      A&B          135          27.0
+A&C      A&C           10           2.0
+B&C      B&C           12           2.4
+A&B&C  A&B&C           18           3.6
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  iSNS1   A        258
+B  iSNS2   B        362
+C ORI_Q3   C         82
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A            28    ORI_Q3     iSNS1
+4   A   B           161     iSNS1     iSNS2
+5   B   B           362     iSNS2     iSNS2
+6   C   B            30    ORI_Q3     iSNS2
+7   A   C            28     iSNS1    ORI_Q3
+8   B   C            30     iSNS2    ORI_Q3
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q3.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q3.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q3.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.A.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.A_B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.A_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.B_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q3.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q3
+---- Mon Jul 20 16:01:33 EEST 2026 :: iSNS vs ORI efficiency Q4 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q4.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q4
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A           92         18.66
+B          B          190         38.54
+C          C           35          7.10
+A&B      A&B          128         25.96
+A&C      A&C            5          1.01
+B&C      B&C           18          3.65
+A&B&C  A&B&C           25          5.07
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  iSNS1   A        258
+B  iSNS2   B        362
+C ORI_Q4   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A           258     iSNS1     iSNS1
+2   B   A           154     iSNS2     iSNS1
+3   C   A            27    ORI_Q4     iSNS1
+4   A   B           161     iSNS1     iSNS2
+5   B   B           362     iSNS2     iSNS2
+6   C   B            43    ORI_Q4     iSNS2
+7   A   C            27     iSNS1    ORI_Q4
+8   B   C            43     iSNS2    ORI_Q4
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q4.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q4.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q4.summary.tsv
+Saved BEDs (exact regions):
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.A.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.A_B.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.A_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.B_C.bed
+ - euler_iSNS_vs_ORI_efficiency_Q4.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_iSNS_vs_ORI_efficiency_Q4
+---- Mon Jul 20 16:01:38 EEST 2026 :: tSNS vs ORI efficiency Q1 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q1.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q1
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          833         54.13
+B          B           68          4.42
+C          C           71          4.61
+A&B      A&B          556         36.13
+A&C      A&C            7          0.45
+B&C      B&C            0          0.00
+A&B&C  A&B&C            4          0.26
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  tSNS1   A       1417
+B  tSNS2   B        635
+C ORI_Q1   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            11    ORI_Q1     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B             3    ORI_Q1     tSNS2
+7   A   C            11     tSNS1    ORI_Q1
+8   B   C             4     tSNS2    ORI_Q1
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q1.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q1.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q1.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.A.bed
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.A_B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.A_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q1.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q1
+---- Mon Jul 20 16:01:42 EEST 2026 :: tSNS vs ORI efficiency Q2 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q2.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q2
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          832         54.20
+B          B           69          4.50
+C          C           66          4.30
+A&B      A&B          552         35.96
+A&C      A&C            8          0.52
+B&C      B&C            0          0.00
+A&B&C  A&B&C            8          0.52
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  tSNS1   A       1417
+B  tSNS2   B        635
+C ORI_Q2   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            14    ORI_Q2     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B             7    ORI_Q2     tSNS2
+7   A   C            14     tSNS1    ORI_Q2
+8   B   C             7     tSNS2    ORI_Q2
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q2.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q2.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q2.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.A.bed
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.A_B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.A_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q2.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q2
+---- Mon Jul 20 16:01:47 EEST 2026 :: tSNS vs ORI efficiency Q3 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q3.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q3
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          829         54.11
+B          B           67          4.37
+C          C           63          4.11
+A&B      A&B          554         36.16
+A&C      A&C           11          0.72
+B&C      B&C            2          0.13
+A&B&C  A&B&C            6          0.39
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  tSNS1   A       1417
+B  tSNS2   B        635
+C ORI_Q3   C         82
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            15    ORI_Q3     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B             8    ORI_Q3     tSNS2
+7   A   C            16     tSNS1    ORI_Q3
+8   B   C             8     tSNS2    ORI_Q3
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q3.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q3.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q3.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.A.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.A_B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.A_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.B_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q3.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q3
+---- Mon Jul 20 16:01:51 EEST 2026 :: tSNS vs ORI efficiency Q4 ----
+setA:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_peaks.narrowPeak
+setB:     /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_peaks.narrowPeak
+KNOWN:    /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/sacCer3_ARS_oridb_confirmed_efficiency_Q4.fullrange.bed
+OUTDIR:   /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency
+OUTPREFIX:/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q4
+Running Rscript...
+Warning messages:
+1: package ‘optparse’ was built under R version 4.3.3 
+2: package ‘GenomeInfoDb’ was built under R version 4.3.3 
+3: package ‘igraph’ was built under R version 4.3.3 
+4: package ‘eulerr’ was built under R version 4.3.3 
+null device 
+          1 
+null device 
+          1 
+
+== Euler (component-based) exact-region counts ==
+      region n_components union_percent
+A          A          837         54.71
+B          B           68          4.44
+C          C           61          3.99
+A&B      A&B          542         35.42
+A&C      A&C            3          0.20
+B&C      B&C            1          0.07
+A&B&C  A&B&C           18          1.18
+
+== Set sizes (input intervals; no midpoint conversion) ==
+     set key n_elements
+A  tSNS1   A       1417
+B  tSNS2   B        635
+C ORI_Q4   C         83
+
+== Pairwise overlaps (element-wise, diagnostic) ==
+  row col overlap_count row_label col_label
+1   A   A          1417     tSNS1     tSNS1
+2   B   A           566     tSNS2     tSNS1
+3   C   A            17    ORI_Q4     tSNS1
+4   A   B           577     tSNS1     tSNS2
+5   B   B           635     tSNS2     tSNS2
+6   C   B            17    ORI_Q4     tSNS2
+7   A   C            17     tSNS1    ORI_Q4
+8   B   C            17     tSNS2    ORI_Q4
+
+Saved plots: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q4.euler.annotated.png | /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q4.euler.clean.png
+Saved summary: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q4.summary.tsv
+Saved BEDs (exact regions):
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.A.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.A_B.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.A_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.B_C.bed
+ - euler_tSNS_vs_ORI_efficiency_Q4.region.A_B_C.bed
+
+Notes:
+ - Inputs are used as-is; there is **no midpoint conversion and no resizing**.
+ - Only the first three BED fields are used (chrom, start, end). Extra columns are ignored; strand is set to '*'.
+ - Euler plot, summary, and region BEDs are all derived from the same **disjoint (exact)** component counts.
+Done: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/eulerPlots/ORI_efficiency/euler_tSNS_vs_ORI_efficiency_Q4
+== Mon Jul 20 16:01:56 EEST 2026 :: Finished Euler grid ==

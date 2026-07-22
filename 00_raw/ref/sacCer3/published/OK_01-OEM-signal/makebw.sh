@@ -1,0 +1,1 @@
+G=../../../data_yeast-NS-seq/yeast-genome/sacCer3-spike.genome ; for BDGGZ in *bedGraph.gz ; do echo $BDGGZ ; BDG=$( basename $BDGGZ .gz ) ; BW=${BDG%.*}.bw ; echo gunzip ; gunzip $BDGGZ ; echo 2bw ; bedGraphToBigWig $BDG $G $BW ; echo gzip ; gzip $BDG ; echo done with that one ; done ; echo done-zo

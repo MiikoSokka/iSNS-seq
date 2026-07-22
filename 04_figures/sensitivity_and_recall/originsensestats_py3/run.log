@@ -1,0 +1,40 @@
+
+tSNS_rep1_summits
+Number of peaks in file:
+    2547 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.5/tSNS_rep1_summits.bed
+
+tSNS_rep2_summits
+Number of peaks in file:
+     818 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.5/tSNS_rep2_summits.bed
+
+iSNS_rep1_summits
+Number of peaks in file:
+    1711 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.5/iSNS_rep1_summits.bed
+
+iSNS_rep2_summits
+Number of peaks in file:
+    1990 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.5/iSNS_rep2_summits.bed
+
+tSNS_rep1_summits.shuffled
+Number of peaks in file:
+    2547 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.5/tSNS_rep1_summits.shuffled.bed
+
+FORK.initiation-zone.weighted-center.median
+Number of peaks in file:
+     584 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/clusteredFORK/weightedCenters/FORK.initiation-zone.weighted-center.median.bed
+
+whitehouse-2013-okseq-wt-yeast-rep1-very-sensitive-local-pe-q2-fragcov-swOEM.ranksorted
+Number of peaks in file:
+     465 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/OK_02_OEM_summits/whitehouse-2013-okseq-wt-yeast-rep1-very-sensitive-local-pe-q2-fragcov-swOEM.ranksorted.bed
+
+whitehouse-2013-okseq-wt-yeast-rep2-very-sensitive-local-pe-q2-fragcov-swOEM.ranksorted
+Number of peaks in file:
+     399 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/OK_02_OEM_summits/whitehouse-2013-okseq-wt-yeast-rep2-very-sensitive-local-pe-q2-fragcov-swOEM.ranksorted.bed
+
+belsky-2015-orc-async-rep1-enhancedlocal_seed10468_summits
+Number of peaks in file:
+      62 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/ORC/04-control-k1-q001/belsky-2015-orc-async-rep1-enhancedlocal_seed10468_summits.bed.gz
+
+belsky-2015-orc-async-rep2-enhancedlocal_seed10468_summits
+Number of peaks in file:
+     107 /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/ORC/04-control-k1-q001/belsky-2015-orc-async-rep2-enhancedlocal_seed10468_summits.bed.gz
