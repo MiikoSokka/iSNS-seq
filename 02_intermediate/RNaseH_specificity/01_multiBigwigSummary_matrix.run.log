@@ -1,0 +1,21 @@
+[Thu Jul 23 16:31:52 EEST 2026] Sanity-checking inputs...
+NOTE: no mm10 blacklist bed found in /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/mm10/annotations - proceeding WITHOUT blacklist filtering.
+[Thu Jul 23 16:31:52 EEST 2026] Computing genome-wide matrix (multiBigwigSummary, binSize=1000bp, 13 tracks)...
+This covers ~2.7M bins x 13 tracks and can take on the order of 30-60+ minutes.
+./06_analysis/analysis_RNaseH_specificity/01_multiBigwigSummary_matrix.sh: line 80: BLACKLIST_ARGS[@]: unbound variable
+[Thu Jul 23 16:32:32 EEST 2026] Sanity-checking inputs...
+NOTE: no mm10 blacklist bed found in /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/mm10/annotations - proceeding WITHOUT blacklist filtering.
+[Thu Jul 23 16:32:32 EEST 2026] Computing genome-wide matrix (multiBigwigSummary, binSize=1000bp, 13 tracks)...
+This covers ~2.7M bins x 13 tracks and can take on the order of 30-60+ minutes.
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 2725532
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/matrix.log
+[Thu Jul 23 18:57:24 EEST 2026] Done.
+  npz matrix: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/matrix.npz
+  raw counts: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/matrix.rawCounts.tab

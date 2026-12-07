@@ -19,10 +19,10 @@ LENGTH=5000
 
 # Set file paths
 RUN_FILE="${RUN_DIR}/generate_heatmaps_referencepoint.sh"
-RFILE1="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q1.midpoints.bed
-RFILE2="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q2.midpoints.bed
-RFILE3="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q3.midpoints.bed
-RFILE4="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q4.midpoints.bed
+RFILE1="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q4.midpoints.bed
+RFILE2="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q3.midpoints.bed
+RFILE3="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q2.midpoints.bed
+RFILE4="$ORI_DIR"/sacCer3_ARS_oridb_confirmed_efficiency_Q1.midpoints.bed
 RFILE5="$ORI2_DIR"/sacCer3_ARS_oridb_likely.midpoints.bed
 RFILE6="$ORI2_DIR"/sacCer3_ARS_oridb_dubious.midpoints.bed
 BW1="$BW_DIR"/tSNS_rep1_treat_pileup.bw

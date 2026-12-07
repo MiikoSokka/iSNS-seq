@@ -1,0 +1,36 @@
+[Thu Jul 23 14:44:35 EEST 2026] Sanity-checking inputs...
+[Thu Jul 23 14:44:35 EEST 2026] Computing genome-wide summary (multiBigwigSummary, binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse_spikein/individual/matrix.log
+[Thu Jul 23 14:46:18 EEST 2026] Plotting Spearman correlation heatmap...
+*Warning*. 62588 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual/correlation_heatmap_individual_spearman.log
+[Thu Jul 23 14:46:34 EEST 2026] Plotting Spearman pairwise scatterplot matrix...
+*Warning*. 62588 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual/correlation_scatterplot_individual_spearman.log
+[Thu Jul 23 14:46:58 EEST 2026] Done. Individual-track correlation outputs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual
+[Thu Jul 23 15:24:32 EEST 2026] Sanity-checking inputs...
+[Thu Jul 23 15:24:32 EEST 2026] Computing genome-wide summary (multiBigwigSummary, binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+           chrM	     16299
+chr4_GL456350_random	    227966
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse_spikein/individual/matrix.log
+[Thu Jul 23 15:27:13 EEST 2026] Plotting Spearman correlation heatmap...
+*Warning*. 62588 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual/correlation_heatmap_individual_spearman.log
+[Thu Jul 23 15:27:23 EEST 2026] Plotting Spearman pairwise scatterplot matrix...
+*Warning*. 62588 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual/correlation_scatterplot_individual_spearman.log
+[Thu Jul 23 15:27:39 EEST 2026] Done. Individual-track correlation outputs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse_spikein/individual

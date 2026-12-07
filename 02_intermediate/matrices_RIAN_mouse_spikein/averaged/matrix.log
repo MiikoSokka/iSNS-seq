@@ -1,0 +1,17 @@
+figure_path: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse_spikein/averaged/matrix.npz
+figure_sha256: 5f22da848f48c2f6427bb71f5745e9915bfcc07b9340f9f92da4e15a4de36b0a
+generated_at: 2026-07-23T12:28:29Z
+user: miikosokka
+host: cis1cmjgpq2
+os: Darwin 25.5.0 Darwin Kernel Version 25.5.0: Tue Jun  9 22:27:52 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T8112
+cpu: Apple M2
+project_root: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+script_path: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/06_analysis/analysis_RIAN_mouse_spikein/03_correlation_averaged.sh
+git_root: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq
+git_branch: main
+git_commit: 97df1f2-dirty
+conda_env: NA
+python: /Users/miikosokka/miniconda3/bin/python | Python 3.11.6
+R: /usr/local/bin/R | R version 4.3.2 (2023-10-31) -- "Eye Holes"
+notes: binSize=10000; 4 replicate-averaged/independent mm10 tracks: li_RIAN_spikein_Ctrl(mean Ctrl_rep1,Ctrl_rep2), li_RIAN_spikein_RNaseH(independent, not averaged), cayrou_liftover(mean rep1,rep2,rep3), pratto(mean ALL.frags.RPKM rep1-5)
+deeptools: multiBigwigSummary 3.5.4.post1

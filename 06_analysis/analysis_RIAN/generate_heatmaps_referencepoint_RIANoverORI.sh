@@ -25,11 +25,13 @@ GENOMEFILE="$GENOME_DIR/hg38.chrom.sizes"
 BLACKLIST="$BLACKLIST_DIR/hg38-blacklist.v2.bed"
 CORE_BED="$PEAK_DIR"/GSE128477_Core_origins_hg38.bed
 STOCH_BED="$PEAK_DIR"/GSE128477_Stochastic_origins_hg38.bed
-CORE_SHUF="${CORE_BED%.bed}.shuffled.bed"
-STOCH_SHUF="${STOCH_BED%.bed}.shuffled.bed"
-RFILE1="${CORE_BED%.bed}.midpoints.bed"
+CORE_FILT="${CORE_BED%.bed}.blacklistFiltered.bed"
+STOCH_FILT="${STOCH_BED%.bed}.blacklistFiltered.bed"
+CORE_SHUF="${CORE_FILT%.bed}.shuffled.bed"
+STOCH_SHUF="${STOCH_FILT%.bed}.shuffled.bed"
+RFILE1="${CORE_FILT%.bed}.midpoints.bed"
 RFILE2="${CORE_SHUF%.bed}.midpoints.bed"
-RFILE3="${STOCH_BED%.bed}.midpoints.bed"
+RFILE3="${STOCH_FILT%.bed}.midpoints.bed"
 RFILE4="${STOCH_SHUF%.bed}.midpoints.bed"
 BW1="$BW_DIR"/GSM8042853_HEK293T_WT_rep1_pe_redup.bw
 BW2="$BW_DIR"/GSM8042854_HEK293T_WT_rep2_pe_redup.bw
@@ -48,10 +50,14 @@ RUNLOG="$OUTDIR"/"${OUTFILE%.*}.run.log"
 source "$PROJECT_ROOT/05_scripts/tools/log_bash.sh"
 exec > >(tee -a "$RUNLOG") 2>&1
 
-####### Generate shuffled controls
+####### Filter real origin sets against the ENCODE blacklist
 
-echo "[$(date)] Generating shuffled controls (excluding ENCODE blacklist)..."
+echo "[$(date)] Filtering Core/Stochastic origins against ENCODE blacklist..."
 
+command -v intersectBed >/dev/null 2>&1 || {
+  echo "Error: intersectBed not found in PATH. Install bedtools first." >&2
+  exit 1
+}
 command -v shuffleBed >/dev/null 2>&1 || {
   echo "Error: shuffleBed not found in PATH. Install bedtools first." >&2
   exit 1
@@ -59,11 +65,29 @@ command -v shuffleBed >/dev/null 2>&1 || {
 [[ -s "$GENOMEFILE" ]] || { echo "Missing: $GENOMEFILE" >&2; exit 1; }
 [[ -s "$BLACKLIST" ]] || { echo "Missing: $BLACKLIST" >&2; exit 1; }
 
+if [[ -f "$CORE_FILT" ]]; then
+  echo "Skipping: $CORE_FILT already exists."
+else
+  intersectBed -v -a "$CORE_BED" -b "$BLACKLIST" | sort -k1,1 -k2,2n > "$CORE_FILT"
+  echo "  -> Saved as: $CORE_FILT ($(wc -l < "$CORE_FILT" | tr -d ' ') / $(wc -l < "$CORE_BED" | tr -d ' ') origins retained)"
+fi
+
+if [[ -f "$STOCH_FILT" ]]; then
+  echo "Skipping: $STOCH_FILT already exists."
+else
+  intersectBed -v -a "$STOCH_BED" -b "$BLACKLIST" | sort -k1,1 -k2,2n > "$STOCH_FILT"
+  echo "  -> Saved as: $STOCH_FILT ($(wc -l < "$STOCH_FILT" | tr -d ' ') / $(wc -l < "$STOCH_BED" | tr -d ' ') origins retained)"
+fi
+
+####### Generate shuffled controls
+
+echo "[$(date)] Generating shuffled controls (excluding ENCODE blacklist)..."
+
 if [[ -f "$CORE_SHUF" ]]; then
   echo "Skipping: $CORE_SHUF already exists."
 else
-  echo "Shuffling: $CORE_BED"
-  shuffleBed -i "$CORE_BED" -g "$GENOMEFILE" -excl "$BLACKLIST" -noOverlapping -maxTries 5000 -seed "$SEED" \
+  echo "Shuffling: $CORE_FILT"
+  shuffleBed -i "$CORE_FILT" -g "$GENOMEFILE" -excl "$BLACKLIST" -noOverlapping -maxTries 5000 -seed "$SEED" \
     | sort -k1,1 -k2,2n > "$CORE_SHUF"
   echo "  -> Saved as: $CORE_SHUF"
 fi
@@ -71,8 +95,8 @@ fi
 if [[ -f "$STOCH_SHUF" ]]; then
   echo "Skipping: $STOCH_SHUF already exists."
 else
-  echo "Shuffling: $STOCH_BED"
-  shuffleBed -i "$STOCH_BED" -g "$GENOMEFILE" -excl "$BLACKLIST" -noOverlapping -maxTries 5000 -seed "$SEED" \
+  echo "Shuffling: $STOCH_FILT"
+  shuffleBed -i "$STOCH_FILT" -g "$GENOMEFILE" -excl "$BLACKLIST" -noOverlapping -maxTries 5000 -seed "$SEED" \
     | sort -k1,1 -k2,2n > "$STOCH_SHUF"
   echo "  -> Saved as: $STOCH_SHUF"
 fi
@@ -81,7 +105,7 @@ fi
 
 echo "[$(date)] Computing midpoints..."
 
-for bed in "$CORE_BED" "$CORE_SHUF" "$STOCH_BED" "$STOCH_SHUF"; do
+for bed in "$CORE_FILT" "$CORE_SHUF" "$STOCH_FILT" "$STOCH_SHUF"; do
   mid="${bed%.bed}.midpoints.bed"
   if [[ -f "$mid" ]]; then
     echo "Skipping: $mid already exists."
@@ -114,7 +138,7 @@ computeMatrix reference-point \
   --numberOfProcessors max
 
 # Create the provenance log file
-log_figure "${MTX}" "$RUN_FILE" "binSize=10, referencePoint center, missingDataAsZero, skipZeros; shuffled controls: bedtools shuffle -excl ENCODE hg38-blacklist.v2, -noOverlapping, seed=$SEED"
+log_figure "${MTX}" "$RUN_FILE" "binSize=10, referencePoint center, missingDataAsZero, skipZeros; Core/Stochastic origins blacklist-filtered (intersectBed -v vs ENCODE hg38-blacklist.v2) before use; shuffled controls generated from the filtered sets: bedtools shuffle -excl ENCODE hg38-blacklist.v2, -noOverlapping, seed=$SEED"
 { computeMatrix --version 2>/dev/null | sed 's/^/deeptools: /' || true; } >> "${MTX%.*}.log"
 
 echo "[$(date)] Matrix ready. Plotting heatmaps..."

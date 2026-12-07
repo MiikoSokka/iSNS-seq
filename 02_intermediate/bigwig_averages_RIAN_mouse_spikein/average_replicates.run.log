@@ -1,0 +1,60 @@
+[Thu Jul 23 14:42:56 EEST 2026] Averaging li_RIAN spike-in tracks (Ctrl rep1, Ctrl rep2, RNaseH)...
+Step 1/3: Binning 3 bigwigs at 10000bp with multiBigwigSummary
+Number of bins found: 272564
+Step 2/3: Averaging bins across replicates (equal weight, mean-skipping 'nan' bins)
+  -> 272564 averaged bins
+Step 3/3: Sorting and converting to bigWig
+Done. Output written to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_mean.mm10.bw
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_mean.mm10.log
+[Thu Jul 23 14:43:38 EEST 2026] Averaging cayrou_liftover replicates (1, 2, 3)...
+Step 1/3: Binning 3 bigwigs at 10000bp with multiBigwigSummary
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272566
+Step 2/3: Averaging bins across replicates (equal weight, mean-skipping 'nan' bins)
+  -> 247708 averaged bins
+Step 3/3: Sorting and converting to bigWig
+Done. Output written to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/cayrou_mean.mm10.bw
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/cayrou_mean.mm10.log
+[Thu Jul 23 14:44:23 EEST 2026] Done. Averaged bigwigs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein
+[Thu Jul 23 14:50:21 EEST 2026] Averaging li_RIAN spike-in Ctrl tracks (Ctrl rep1, Ctrl rep2)...
+Step 1/3: Binning 2 bigwigs at 10000bp with multiBigwigSummary
+Number of bins found: 272564
+Step 2/3: Averaging bins across replicates (equal weight, mean-skipping 'nan' bins)
+  -> 272564 averaged bins
+Step 3/3: Sorting and converting to bigWig
+Done. Output written to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_Ctrl_mean.mm10.bw
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_Ctrl_mean.mm10.log
+[Thu Jul 23 14:51:02 EEST 2026] Averaging cayrou_liftover replicates (1, 2, 3)...
+Skipping: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/cayrou_mean.mm10.bw already exists.
+[Thu Jul 23 14:51:02 EEST 2026] Done. Averaged bigwigs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein
+[Thu Jul 23 15:08:48 EEST 2026] Averaging li_RIAN spike-in Ctrl tracks (Ctrl rep1, Ctrl rep2)...
+Skipping: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_Ctrl_mean.mm10.bw already exists.
+[Thu Jul 23 15:08:48 EEST 2026] Averaging cayrou_liftover replicates (1, 2, 3)...
+Skipping: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/cayrou_mean.mm10.bw already exists.
+[Thu Jul 23 15:08:48 EEST 2026] Averaging pratto peak replicates (Rep1..Rep5)...
+Step 1/3: Binning 5 bigwigs at 10000bp with multiBigwigSummary
+Number of bins found: 273121
+Step 2/3: Averaging bins across replicates (equal weight, mean-skipping 'nan' bins)
+  -> 273121 averaged bins
+Step 3/3: Sorting and converting to bigWig
+Done. Output written to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/pratto_mean.mm10.bw
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/pratto_mean.mm10.log
+[Thu Jul 23 15:09:57 EEST 2026] Done. Averaged bigwigs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein
+[Thu Jul 23 15:22:58 EEST 2026] Averaging li_RIAN spike-in Ctrl tracks (Ctrl rep1, Ctrl rep2)...
+Skipping: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/li_RIAN_spikein_Ctrl_mean.mm10.bw already exists.
+[Thu Jul 23 15:22:58 EEST 2026] Averaging cayrou_liftover replicates (1, 2, 3)...
+Skipping: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/cayrou_mean.mm10.bw already exists.
+[Thu Jul 23 15:22:58 EEST 2026] Averaging pratto ALL.frags.RPKM replicates (Rep1..Rep5)...
+Step 1/3: Binning 5 bigwigs at 10000bp with multiBigwigSummary
+Number of bins found: 272566
+Step 2/3: Averaging bins across replicates (equal weight, mean-skipping 'nan' bins)
+  -> 272566 averaged bins
+Step 3/3: Sorting and converting to bigWig
+Done. Output written to: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/pratto_mean.mm10.bw
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein/pratto_mean.mm10.log
+[Thu Jul 23 15:24:24 EEST 2026] Done. Averaged bigwigs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/bigwig_averages_RIAN_mouse_spikein

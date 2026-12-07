@@ -1,0 +1,31 @@
+[Thu Jul 23 20:15:59 EEST 2026] Computing matrix at 10kb (binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/multires/matrix_10kb.log
+[Thu Jul 23 20:17:19 EEST 2026] Computing matrix at 100kb (binSize=100000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 27268
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/multires/matrix_100kb.log
+[Thu Jul 23 20:17:28 EEST 2026] Computing matrix at 1Mb (binSize=1000000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr4_GL456350_random	    227966
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 2737
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/multires/matrix_1Mb.log
+[Thu Jul 23 20:17:30 EEST 2026] Done. Multi-resolution matrices in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/RNaseH_specificity/multires

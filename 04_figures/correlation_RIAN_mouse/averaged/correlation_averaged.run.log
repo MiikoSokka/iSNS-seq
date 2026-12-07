@@ -1,0 +1,95 @@
+[Thu Jul 23 12:27:42 EEST 2026] Sanity-checking inputs...
+[Thu Jul 23 12:27:42 EEST 2026] Computing genome-wide summary (multiBigwigSummary, binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse/averaged/matrix.log
+[Thu Jul 23 12:28:12 EEST 2026] Plotting Spearman correlation heatmap...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_heatmap_averaged_spearman.log
+[Thu Jul 23 12:28:20 EEST 2026] Plotting Spearman pairwise scatterplot matrix...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_scatterplot_averaged_spearman.log
+[Thu Jul 23 12:28:31 EEST 2026] Done. Replicate-averaged correlation outputs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged
+[Thu Jul 23 15:07:32 EEST 2026] Sanity-checking inputs...
+[Thu Jul 23 15:07:32 EEST 2026] Computing genome-wide summary (multiBigwigSummary, binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+chr1_GL456211_random	    241735
+ chrUn_GL456390	     24668
+ chrUn_GL456396	     21240
+chrY_JH584303_random	    158099
+ chrUn_GL456379	     72385
+chr5_JH584297_random	    205776
+chr1_GL456210_random	    169725
+chrX_GL456233_random	    336933
+chr5_GL456354_random	    195993
+ chrUn_GL456389	     28772
+ chrUn_GL456366	     47073
+ chrUn_GL456378	     31602
+ chrUn_GL456385	     35240
+chrY_JH584301_random	    259875
+chr5_JH584298_random	    184189
+ chrUn_GL456387	     24685
+chr1_GL456221_random	    206961
+ chrUn_GL456382	     23158
+chr5_JH584296_random	    199368
+chr4_GL456216_random	     66673
+ chrUn_GL456360	     31704
+chr1_GL456212_random	    153618
+ chrUn_GL456392	     23629
+chr5_JH584299_random	    953012
+           chrM	     16299
+chr7_GL456219_random	    175968
+ chrUn_GL456383	     38659
+ chrUn_GL456372	     28664
+chr4_JH584295_random	      1976
+chr4_GL456350_random	    227966
+ chrUn_JH584304	    114452
+ chrUn_GL456367	     42057
+chr4_JH584292_random	     14945
+ chrUn_GL456239	     40056
+ chrUn_GL456370	     26764
+ chrUn_GL456381	     25871
+chrY_JH584300_random	    182347
+ chrUn_GL456368	     20208
+chr4_JH584294_random	    191905
+ chrUn_GL456393	     55711
+chr4_JH584293_random	    207968
+chr1_GL456213_random	     39340
+ chrUn_GL456359	     22974
+ chrUn_GL456394	     24323
+chrY_JH584302_random	    155838
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse/averaged/matrix.log
+[Thu Jul 23 15:08:21 EEST 2026] Plotting Spearman correlation heatmap...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_heatmap_averaged_spearman.log
+[Thu Jul 23 15:08:32 EEST 2026] Plotting Spearman pairwise scatterplot matrix...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_scatterplot_averaged_spearman.log
+[Thu Jul 23 15:08:40 EEST 2026] Done. Replicate-averaged correlation outputs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged
+[Thu Jul 23 15:22:10 EEST 2026] Sanity-checking inputs...
+[Thu Jul 23 15:22:10 EEST 2026] Computing genome-wide summary (multiBigwigSummary, binSize=10000)...
+
+The following chromosome names did not match between the bigwig files
+chromosome	length
+           chrM	     16299
+*Warning*
+The resulting bed file does not contain information for the chromosomes that were not common between the bigwig files
+Number of bins found: 272564
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/02_intermediate/matrices_RIAN_mouse/averaged/matrix.log
+[Thu Jul 23 15:22:38 EEST 2026] Plotting Spearman correlation heatmap...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_heatmap_averaged_spearman.log
+[Thu Jul 23 15:22:44 EEST 2026] Plotting Spearman pairwise scatterplot matrix...
+*Warning*. 24858 NaN values were found. They will be removed along with the corresponding bins in other samples for the computation and plotting
+wrote /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged/correlation_scatterplot_averaged_spearman.log
+[Thu Jul 23 15:22:50 EEST 2026] Done. Replicate-averaged correlation outputs in: /Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/04_figures/correlation_RIAN_mouse/averaged
