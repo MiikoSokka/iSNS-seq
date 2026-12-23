@@ -27,12 +27,22 @@ that the preprocessing scripts in step 2 produce, so run the check after step 2.
 `00_raw/MANIFEST_unused.md5` lists files that the original project held but
 that no analysis reads; see `00_raw/ref/sacCer3/published/README.txt`.
 
-## 2. Reference preprocessing (`05_scripts/02_preprocess_ref/`, in numeric order)
+## 2. Reference preprocessing (`05_scripts/02_preprocess_ref/`)
 
-`01`–`06` yeast annotations (OriDB classes, GTF classes, G4, spike-in genome,
-midpoints, RNA-seq), `10` sacCer1→sacCer3 liftover, `11`–`15` mouse tracks
-(Cayrou liftover, Pratto peaks, tRNA genes, ENCODE averages), `20`–`21` FASTA
-index and bowtie2 index. Details: `05_scripts/02_preprocess_ref/README.txt`.
+Run in this order: `01`–`04` (OriDB classes, GTF classes, G4, spike-in genome),
+then `10` (sacCer1→sacCer3 liftover), then `05` (midpoints; it needs the lifted
+BED files from `10`), `06` (RNA-seq), `11`–`15` (mouse tracks: Cayrou liftover,
+Pratto peaks, tRNA genes, ENCODE averages), and `20`–`21` (FASTA index, bowtie2
+index). Details: `05_scripts/02_preprocess_ref/README.txt`.
+
+Tested 2026-12-23 in a fresh clone: the yeast part (`01`–`06`, `10`, `20`, `21`
+plus fetch scripts `01`–`03`, `07` and the G4 table) reproduced 120 of 123
+yeast entries in `00_raw/MANIFEST.md5` byte for byte. The other three are
+`sacCer3_spikeins.fa{,.gz,.fai}`: the paper's copy was built in October 2025,
+before commit 97df1f2 (July 2026) uppercased 132 soft-masked bases in
+`BKGmimic.fa` and added a final newline to `SNSmimic.fa`. The sequence is the
+same, and the bowtie2 index (case-insensitive) rebuilds identically, so the
+mapping is unaffected.
 
 ## 3. Mapping (`05_scripts/03_map_data/`, Oscar HPC)
 
