@@ -63,6 +63,7 @@ dcd0298067316f3e86db6bc9b1d0a086	hg38main	00_raw/ref/hg38/genomes/hg38.chrom.siz
 766848c2a632d1b9dd12fac98ce02bd3	gunzip	00_raw/ref/hg38/annotations/hg38-blacklist.v2.bed	https://github.com/Boyle-Lab/Blacklist/raw/master/lists/hg38-blacklist.v2.bed.gz
 # --- mm10 genome (UCSC; used for GC content in analysis_RNaseH_specificity) ---
 7e329b2bf419a9f5a7dc42c625c884ac	gunzip	00_raw/ref/mm10/genomes/mm10.fa	$UCSC/mm10/bigZips/mm10.fa.gz
+5a103c9a15dd660c295a089ef5035672	plain	00_raw/ref/mm10/genomes/mm10.chrom.sizes	$UCSC/mm10/bigZips/mm10.chrom.sizes
 # --- mm10: Li et al. RIAN-seq, mESC (GSE254469, part of GSE254471) ---
 41136b7285ec854138a4849319d21363	plain	00_raw/ref/mm10/published/li_RIAN/GSM8042848_mESC_WT_rep1_pe_redup.bw	$GEO/samples/GSM8042nnn/GSM8042848/suppl/GSM8042848_mESC_WT_rep1_pe_redup.bw
 0e38008ebf6661608df0a8c2a8383823	plain	00_raw/ref/mm10/published/li_RIAN/GSM8042849_mESC_WT_rep2_pe_redup.bw	$GEO/samples/GSM8042nnn/GSM8042849/suppl/GSM8042849_mESC_WT_rep2_pe_redup.bw
@@ -126,11 +127,18 @@ while IFS=$'\t' read -r md5 action rel url; do
   if [[ "$MODE" == "fetch" && ! -s "$dest" ]]; then
     echo "Downloading $rel"
     mkdir -p "$(dirname "$dest")"
-    tmp="$dest.part"
+    # Download to $dl with resume (-C -), so a dropped connection (curl error
+    # 56 on GEO, 2026-12-23) picks up where it stopped, both on retry and on
+    # the next run. Decompress/filter only after the download is complete.
+    dl="$dest.download"; tmp="$dest.part"
+    if ! curl -fL -C - --retry 5 --retry-all-errors --retry-delay 10 --progress-bar -o "$dl" "$url"; then
+      echo "DOWNLOAD FAILED  $rel (rerun to resume)"
+      n_fail=$((n_fail+1)); failed+=("$rel"); continue
+    fi
     case "$action" in
-      plain)    curl -fL --retry 3 --progress-bar -o "$tmp" "$url" ;;
-      gunzip)   curl -fL --retry 3 --progress-bar "$url" | gunzip -c > "$tmp" ;;
-      hg38main) curl -fL --retry 3 --progress-bar "$url" | awk -F'\t' '$1 ~ /^chr([0-9]+|X|Y)$/' | sort -k1,1 > "$tmp" ;;
+      plain)    mv "$dl" "$tmp" ;;
+      gunzip)   gunzip -c "$dl" > "$tmp" && rm -f "$dl" ;;
+      hg38main) awk -F'\t' '$1 ~ /^chr([0-9]+|X|Y)$/' "$dl" | sort -k1,1 > "$tmp" && rm -f "$dl" ;;
       *) echo "Unknown action $action" >&2; exit 1 ;;
     esac
     mv "$tmp" "$dest"

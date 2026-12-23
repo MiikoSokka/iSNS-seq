@@ -19,8 +19,9 @@ Used by the analyses:
   RNAseq/              GSE162197, fetched by 05_scripts/01_fetch_ref/03_fetch_RNAseq.sh
                        and processed by 05_scripts/02_preprocess_ref/06_process_RNAseq.sh.
 
-Not used by any analysis (kept only in the cold-storage copy of John's files,
-forMiiko20240912-*.zip; not fetched by any script):
+Not used by any analysis, not fetched by any script and not kept anywhere in
+this project. John Urban may still have them; most can be regenerated from the
+public reads with the code in John's repo:
   OK_01-OEM-signal/    genome-wide OEM bedGraphs/bigwigs behind OK_02 (IGV viewing)
   clusteredFORK/drive-download-.../FORKseq.inits.midpoints.roman.density.bedGraph
   ORC/bam, ORC/bigwig, the other seven ORC/0*-* peak folders, and the non-summit

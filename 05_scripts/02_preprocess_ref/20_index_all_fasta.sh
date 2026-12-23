@@ -7,6 +7,7 @@ PROJECT_ROOT="${PROJECT_ROOT:-$(git rev-parse --show-toplevel 2>/dev/null || pwd
 GENOMEDIRS=(
   "$PROJECT_ROOT/00_raw/ref/sacCer1/genomes"
   "$PROJECT_ROOT/00_raw/ref/sacCer3/genomes"
+  "$PROJECT_ROOT/00_raw/ref/mm10/genomes"   # mm10.fa.fai; mm10.chrom.sizes comes from UCSC (05_fetch_manual_downloads.sh)
 )
 
 command -v samtools >/dev/null 2>&1 || {

@@ -41,7 +41,11 @@ for pair in "${FILES[@]}"; do
   fi
 
   echo "Downloading $ACC ($DESC)..."
-  curl -fL -o "$OUT" "https://www.encodeproject.org/files/${ACC}/@@download/${ACC}.bigWig"
+  # Download to .part with resume, so an interrupted file is never mistaken
+  # for a finished one, and a rerun continues where it stopped.
+  curl -fL -C - --retry 5 --retry-all-errors --retry-delay 10 -o "$OUT.part" \
+    "https://www.encodeproject.org/files/${ACC}/@@download/${ACC}.bigWig"
+  mv "$OUT.part" "$OUT"
 done
 
 echo "Done. Files in: $TARGET_DIR"

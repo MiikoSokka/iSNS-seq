@@ -35,14 +35,20 @@ BED files from `10`), `06` (RNA-seq), `11`–`15` (mouse tracks: Cayrou liftover
 Pratto peaks, tRNA genes, ENCODE averages), and `20`–`21` (FASTA index, bowtie2
 index). Details: `05_scripts/02_preprocess_ref/README.txt`.
 
-Tested 2026-12-23 in a fresh clone: the yeast part (`01`–`06`, `10`, `20`, `21`
-plus fetch scripts `01`–`03`, `07` and the G4 table) reproduced 120 of 123
-yeast entries in `00_raw/MANIFEST.md5` byte for byte. The other three are
-`sacCer3_spikeins.fa{,.gz,.fai}`: the paper's copy was built in October 2025,
-before commit 97df1f2 (July 2026) uppercased 132 soft-masked bases in
-`BKGmimic.fa` and added a final newline to `SNSmimic.fa`. The sequence is the
-same, and the bowtie2 index (case-insensitive) rebuilds identically, so the
-mapping is unaffected.
+Tested 2026-12-23 in a fresh clone: all fetch scripts and all preprocessing
+steps, then `md5sum -c 00_raw/MANIFEST.md5`, reproduced all 200 entries byte
+for byte (the four fastq files from ENA included). About 11 GB of downloads and
+1.5 hours. The first pass exposed three bugs (a GEO download that did not resume,
+no script for `mm10.chrom.sizes` and `mm10.fa.fai`, and stale empty midpoint
+files not being rebuilt); after the fixes the failed steps were rerun in the
+same clone.
+
+Three of those entries, `sacCer3_spikeins.fa{,.gz,.fai}`, hold the checksums of
+the rebuilt files, not of the paper's copy. The paper's copy was built in
+October 2025, before commit 97df1f2 (July 2026) uppercased 132 soft-masked
+bases in `BKGmimic.fa` and added a final newline to `SNSmimic.fa`. The sequence
+is the same, and the bowtie2 index (case-insensitive) is identical to the one
+used for mapping, so the mapping is unaffected.
 
 ## 3. Mapping (`05_scripts/03_map_data/`, Oscar HPC)
 
