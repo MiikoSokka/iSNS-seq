@@ -1,0 +1,7 @@
+name: macs3
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - macs3
+  - python=3.11

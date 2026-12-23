@@ -1,0 +1,55 @@
+# Ignore everything by default
+*
+
+# Allow directories (so Git can traverse them)
+!*/
+
+# Allow scripts and notebooks
+!*.sh
+!*.py
+!*.R
+!*.ipynb
+
+# Top-level repository files
+!.gitignore
+!README.md
+!LICENSE
+
+# Allow readme files
+!README.txt
+!readme.txt
+!README
+!readme
+
+# Allow log files
+!*.log
+
+# Keep the mimic fasta
+!00_raw/ref/sacCer3/genomes/spikeins/BKGmimic.fa
+!00_raw/ref/sacCer3/genomes/spikeins/SNSmimic.fa
+
+# Project configuration (manifests read by the fetch scripts, sample sheet)
+!01_config/*.tsv
+
+# Hand-made or non-downloadable inputs (see 05_scripts/01_fetch_ref/README.txt)
+!00_raw/ref/sacCer1/annotations/oridb/sacCer1_ARS_oridb.tsv
+!00_raw/ref/sacCer1/published/2013_hawkins/mmc2.xlsx
+!00_raw/ref/sacCer3/published/ORC/04-control-k1-q001/*_summits.bed.gz
+!06_analysis/analysis_efficiency_hawkins_smith/hawkins_timecourse/liftover_sacCer1_to_sacCer3/efficiency_sacCer1.tsv
+!04_figures/spikein_CPMs/ratios.tsv
+!04_figures/IGV_snapshots/*.xml
+!00_raw/ref/sacCer3/published/ORC/upper_directoryLevel_files/*.txt
+!00_raw/ref/sacCer3/published/ORC/upper_directoryLevel_files/fastq.fofn
+
+# Checksum manifest of 00_raw
+!00_raw/MANIFEST.md5
+!00_raw/MANIFEST_unused.md5
+
+# Reproducibility docs and conda environments
+!RUN_ORDER.md
+!07_workflows/envs/*.yml
+!07_workflows/envs/*.txt
+
+# Samples sequenced but not used or deposited: never commit
+00_raw/fastq/MSL3_01/
+00_raw/fastq/MSL3_07/

@@ -1,0 +1,16 @@
+name: umap_v2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.11
+  - anaconda::pandas
+  - anaconda::scikit-learn
+  - conda-forge::umap-learn
+  - conda-forge::matplotlib
+  - ipykernel
+  - conda-forge::seaborn
+  - bedtools
+  - pybedtools
+  - anaconda::jinja2
+  - conda-forge::tifffile

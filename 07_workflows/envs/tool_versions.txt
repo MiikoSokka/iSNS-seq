@@ -1,0 +1,52 @@
+# Tool versions on the analysis Mac, recorded 2026-12-23.
+# Conda environments: see *.yml in this folder (full pins, osx-arm64) and
+# *.from-history.yml (only what was requested; use these on other platforms).
+# Which scripts use which environment: see RUN_ORDER.md.
+
+## macOS
+  ProductName:		macOS
+  ProductVersion:		26.7.1
+  BuildVersion:		25G241
+  arch: arm64
+
+## Homebrew (/opt/homebrew/bin, on PATH outside conda)
+  bedtools: bedtools v2.31.1
+  samtools: samtools 1.24
+  bowtie2: /opt/homebrew/bin/../Cellar/bowtie2/2.5.5/bin/bowtie2-align-s version 2.5.5
+
+## UCSC Kent tools (~/randombashtools; UCSC macOS binaries, download date not recorded)
+  bedGraphToBigWig: bedGraphToBigWig v 2.10 - Convert a bedGraph file to bigWig format (bbi version: 4).
+  liftOver: no version string
+  bigWigToBedGraph: no version string
+  wigToBigWig: no version string
+
+## Conda base (deepTools is installed here and used without activating an env)
+  deeptools: computeMatrix 3.5.4.post1
+  macs3 (sns-seq env): macs3 3.0.2
+  macs3 (macs3 env): macs3 3.0.3
+
+## R (/usr/local/bin/Rscript)
+  R version 4.3.2 (2023-10-31)
+  dplyr: 1.1.4
+  eulerr: 7.0.2
+  GenomeInfoDb: 1.38.8
+  GenomicRanges: 1.54.1
+  ggplot2: 3.5.2
+  igraph: 2.1.4
+  IRanges: 2.36.0
+  MASS: 7.3.60.0.1
+  optparse: 1.7.5
+  readr: 2.1.5
+  rtracklayer: 1.62.0
+  scales: 1.4.0
+  tidyverse: 2.0.0
+
+## Oscar (Brown CCV) modules, as loaded in the *.sbatch.sh scripts
+  module load bedtools2/2.31.1-i526
+  module load bowtie2/2.5.3-qgscc2u samtools/1.16.1-txuglks
+  module load miniconda3
+  module load miniforge3/25.3.0
+  The Oscar conda env 'deeptools' (RIAN analyses) was not exported; see the sbatch scripts.
+
+## Other
+  OK-seq / ORC / FORK reference processing (John Urban): bowtie2 2.4.4, MACS 3.0.0a6, picard 2.23.4

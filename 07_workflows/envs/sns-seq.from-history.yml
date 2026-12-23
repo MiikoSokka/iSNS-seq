@@ -1,0 +1,15 @@
+name: sns-seq
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - jupyterlab
+  - matplotlib
+  - pandas
+  - seaborn
+  - biopython
+  - libgfortran
+  - numpy
+  - libgfortran5
+  - bioconda::pybigwig
+  - bioconda::pybedtools

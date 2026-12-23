@@ -13,3 +13,34 @@ replicates, unique-reads and all-reads signal per strand (8 files).
 Output: 00_raw/ref/mm10/published/encode_totalRNA_mESC/.
 See ../02_preprocess_ref/15_average_encode_totalRNA_mESC.sh for the replicate-averaged
 IGV-viewing tracks.
+
+05_fetch_manual_downloads.sh
+Re-downloads the public reference files that were originally fetched by hand
+from GEO, UCSC, the Boyle lab blacklist repository and PLOS, and checks each one
+against the MD5 of the copy used for the paper (recorded 2026-12-22):
+  hg38: GSE254471 HEK293T RIAN bigwigs, GSE128477 core/stochastic origins,
+        hg38.chrom.sizes (chr1-22, X, Y only), hg38-blacklist.v2.bed
+  mm10: mm10.fa, li_RIAN mESC bigwigs (GSM8042848-52), Pratto GSE148327 bigwigs
+        and OriSSDS_Peaks bedgraphs
+  mm9:  Cayrou GSE68347 wigs (input to 02_preprocess_ref/11_liftover_mm9_to_mm10_cayrou.sh)
+  sacCer1: G4 DatasetS1.TXT
+Options: --check (only test that every URL still answers), --verify (only check
+the MD5s of files already on disk).
+
+06_fetch_fastq_ENA.sh
+Downloads this study's reads from ENA project PRJEB95115 (runs ERR15973898-900,
+ERR15973921) into 00_raw/fastq/<sample_id>/ under the Novogene file names, and
+checks them against the Novogene MD5s. Uses ENA FTP with resume; about 40 min.
+
+07_fetch_JohnUrban_files.sh
+Downloads the OK-seq OEM summits and the FORK-seq files the analyses use from
+https://github.com/JohnUrban/iSNS-seq, pinned to commit ad4b5dd, and checks MD5s.
+
+Kept in git instead of fetched, each with a README.txt beside it:
+  00_raw/ref/sacCer1/annotations/oridb/sacCer1_ARS_oridb.tsv (OriDB is a live database)
+  00_raw/ref/sacCer1/published/2013_hawkins/mmc2.xlsx (no scriptable download)
+  00_raw/ref/sacCer3/published/ORC/04-control-k1-q001/*_summits.bed.gz (not public elsewhere)
+  00_raw/ref/sacCer3/genomes/spikeins/{BKG,SNS}mimic.fa
+  01_config/ (manifests read by 01_ and 02_fetch scripts; samples.tsv)
+
+All of 00_raw that the analyses need is listed with MD5s in 00_raw/MANIFEST.md5.

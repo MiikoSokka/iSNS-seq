@@ -1,0 +1,10 @@
+name: py27
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - pybedtools
+  - numpy
+  - pip
+  - python=2.7
+  - scipy

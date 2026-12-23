@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Session genome="sacCer3" locus="chrIII:136872-144776" nextAutoscaleGroup="4" version="8">
+    <Resources>
+        <Resource path="../../03_results/peaks/macs3_q0.05/tSNS_rep2_treat_pileup.bw" type="bw"/>
+        <Resource path="../../03_results/peaks/macs3_q0.05/iSNS_rep2_treat_pileup.bw" type="bw"/>
+        <Resource path="../../03_results/peaks/macs3_q0.05/tSNS_rep1_treat_pileup.bw" type="bw"/>
+        <Resource path="../../03_results/peaks/macs3_q0.05/iSNS_rep1_treat_pileup.bw" type="bw"/>
+        <Resource path="../../00_raw/ref/sacCer3/annotations/sacCer3.ensGene.snoRNA.bed" type="bed"/>
+        <Resource path="../../00_raw/ref/sacCer3/annotations/sacCer3.ensGene.mRNA.bed" type="bed"/>
+        <Resource path="../../00_raw/ref/sacCer3/published/RNAseq/GSE162197_EV1_WT_average.bw" type="bw"/>
+        <Resource path="../../00_raw/ref/sacCer3/annotations/sacCer3.ensGene.tRNA.bed" type="bed"/>
+        <Resource path="../../00_raw/ref/sacCer3/annotations/sacCer3_ARS_oridb_confirmed.bed" type="bed"/>
+    </Resources>
+    <Panel height="258" name="DataPanel" width="1452">
+        <Track attributeKey="iSNS_rep1_treat_pileup.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,175,175" displayMode="EXPANDED" fontSize="10" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep1_treat_pileup.bw" name="iSNS_rep1_treat_pileup.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="100.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="iSNS_rep2_treat_pileup.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,175,175" displayMode="EXPANDED" fontSize="10" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/iSNS_rep2_treat_pileup.bw" name="iSNS_rep2_treat_pileup.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="100.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tSNS_rep2_treat_pileup.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="243,65,0" colorScale="ContinuousColorScale;0.0;166.5;255,255,255;243,65,0" displayMode="EXPANDED" fontSize="10" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep2_treat_pileup.bw" name="tSNS_rep2_treat_pileup.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="200.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tSNS_rep1_treat_pileup.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="243,65,0" displayMode="EXPANDED" fontSize="10" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/03_results/peaks/macs3_q0.05/tSNS_rep1_treat_pileup.bw" name="tSNS_rep1_treat_pileup.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="100.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="GSE162197_EV1_WT_average.bw" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" displayMode="EXPANDED" fontSize="10" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/published/RNAseq/GSE162197_EV1_WT_average.bw" name="GSE162197_EV1_WT_average.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="1735.142" minimum="0.0" type="LINEAR"/>
+        </Track>
+    </Panel>
+    <Panel height="385" name="FeaturePanel" width="1452">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" displayMode="EXPANDED" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="POSITIVE" shouldShowTranslation="false" visible="true"/>
+        <Track attributeKey="sacCer3.ensGene.mRNA.bed" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;13.0;255,255,255;0,0,178" displayMode="EXPANDED" fontSize="10" groupByStrand="false" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.mRNA.bed" name="sacCer3.ensGene.mRNA.bed" visible="true"/>
+        <Track attributeKey="sacCer3.ensGene.tRNA.bed" clazz="org.broad.igv.track.FeatureTrack" color="255,0,34" fontSize="10" groupByStrand="false" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.tRNA.bed" name="sacCer3.ensGene.tRNA.bed" visible="true"/>
+        <Track attributeKey="sacCer3.ensGene.snoRNA.bed" clazz="org.broad.igv.track.FeatureTrack" color="208,174,0" fontSize="10" groupByStrand="false" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3.ensGene.snoRNA.bed" name="sacCer3.ensGene.snoRNA.bed" visible="true"/>
+        <Track attributeKey="sacCer3_ARS_oridb_confirmed.bed" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" groupByStrand="false" id="/Users/miikosokka/Library/CloudStorage/GoogleDrive-miiko_sokka@brown.edu/My Drive/neretti-lab/projects/2025_sns-seq_manuscript/iSNS-seq/00_raw/ref/sacCer3/annotations/sacCer3_ARS_oridb_confirmed.bed" name="sacCer3_ARS_oridb_confirmed.bed" visible="true"/>
+    </Panel>
+    <PanelLayout dividerFractions="0.4"/>
+    <HiddenAttributes>
+        <Attribute name="DATA FILE"/>
+        <Attribute name="DATA TYPE"/>
+        <Attribute name="NAME"/>
+    </HiddenAttributes>
+</Session>
