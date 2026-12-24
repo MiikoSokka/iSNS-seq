@@ -19,6 +19,8 @@ precision, heatmaps, RNA-seq correlations, spike-in counts, and the comparisons
 with published mouse origin maps (SNS-seq, OriSSDS) and RIAN-seq data. In the
 code, tSNS is traditional SNS-seq and iSNS is the improved protocol.
 
+To rebuild, see RUN_ORDER.md
+
 See also [github.com/JohnUrban/iSNS-seq](https://github.com/JohnUrban/iSNS-seq).
 
 
