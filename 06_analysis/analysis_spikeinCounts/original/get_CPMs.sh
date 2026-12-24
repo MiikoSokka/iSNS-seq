@@ -6,10 +6,10 @@ arNS
 arG4
 )
 SAMPLE=(
-MSL3_02
-MSL3_03
-MSL3_08
-MSL3_09
+tSNS_rep1
+iSNS_rep1
+tSNS_rep2
+iSNS_rep2
 )
 
 for i in "${SAMPLE[@]}"; do

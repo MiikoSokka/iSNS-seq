@@ -10,10 +10,10 @@ print(f"Project root: {PROJECT_ROOT}")
 # Define folder and files
 bw_folder = '/Users/miikosokka/Library/CloudStorage/Dropbox/gerbi/sequencing/lane-3/data/bw_CPM'
 bw_files = [
-    os.path.join(bw_folder, "MSL3_03.coverage.cpm.bw"),
-    os.path.join(bw_folder, "MSL3_09.coverage.cpm.bw"),
-    os.path.join(bw_folder, "MSL3_02.coverage.cpm.bw"),
-    os.path.join(bw_folder, "MSL3_08.coverage.cpm.bw"),
+    os.path.join(bw_folder, "iSNS_rep1.coverage.cpm.bw"),
+    os.path.join(bw_folder, "iSNS_rep2.coverage.cpm.bw"),
+    os.path.join(bw_folder, "tSNS_rep1.coverage.cpm.bw"),
+    os.path.join(bw_folder, "tSNS_rep2.coverage.cpm.bw"),
 ]
 
 # Run summary

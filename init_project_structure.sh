@@ -15,7 +15,7 @@ mkdir -p \
   "$PROJECT_ROOT"/00_raw/ref/sacCer1/{annotations/{G4,oridb},genomes,published} \
   "$PROJECT_ROOT"/00_raw/ref/sacCer3/{annotations,genomes/{indexes,spikeins},published} \
   "$PROJECT_ROOT"/01_config \
-  "$PROJECT_ROOT"/02_intermediate/{bam_raw,bam_dedup,bam_dedup_noSpikeinChrM,bam_MSL} \
+  "$PROJECT_ROOT"/02_intermediate/{bam_raw,bam_dedup,bam_dedup_noSpikeinChrM} \
   "$PROJECT_ROOT"/03_results/peaks/{lanceotron_T1_C0.1_W400,lanceotron_T1_C0.5_W400,lanceotron_T1.5_C0.1_W400,lanceotron_T1.7_C0.1_W400,lanceotron_T2_C0.01_W400,lanceotron_T2_C0.1_W400} \
   "$PROJECT_ROOT"/03_results/tracks \
   "$PROJECT_ROOT"/04_figures \
